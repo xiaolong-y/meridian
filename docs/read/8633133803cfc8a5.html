@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Investor’s Guide to Quantum Computing, Part 2 — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    <a href="7e1667863d74a757.html" title="The Investor’s Guide to Quantum Computing, Part 1">&larr; prev</a>
+    <a href="57413c4b17d55aa6.html" title="Every call">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">The Investor’s Guide to Quantum Computing, Part 2</h1>
+    <div class="article-meta">
+      <span class="article-source">Quantum Computing Report</span>
+      <span>Doug Finke</span>
+      <span>5h</span>
+      <span class="article-category">quantum</span>
+      <span>2527 words</span>
+      <span>13 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Scaling Quantum Computing and Addressable Markets (QMM)<br>
+By Global Quantum Intelligence (GQI) for the Quantum Computing Report (QCR)<br>
+In Part 1 of this Quantum Computing Report (QCR) investor series, we established the foundational mechanics of quantum computing, dissected the GQI Quantum Tech Stack, compared the eight competing qubit modalities, and mapped the five tiers of the global vendor ecosystem.<br>
+For an institutional, venture, or private equity investor, the logical next question is when and how these physics experiments translate into industrial-scale systems and quantifiable cash flows. Public management consultancies routinely publish inflated, linear market projections, conflating classical high-performance computing (HPC) upgrades, generic IT consulting, and post-quantum software rollouts with pure-play quantum revenue.<br>
+In Part 2, we strip away the consultancy hype using two core Global Quantum Intelligence (GQI) frameworks:<br>
+- The GQI Hardware Scaling Model & Quop Eras: How quantum processors must scale across six orders of magnitude, navigating error-correction overheads, decoder latency, interconnect bottlenecks, and the “Secondary Era Access Criteria” of footprint, power, and cost.<br>
+- The GQI Quantum Market Model (QMM): Our bottom-up, scenario-driven quantitative telescope that translates hardware era transitions into Total Addressable Market (TAM), Service Addressable Market (SAM), and Service Obtainable Market (SOM) curves across value-chain segments, end-use verticals, and geopolitical blocs.<br>
+1. The GQI Hardware Scaling Model: Measuring Progress in “Quops”<br>
+Unlocking commercially transformative use cases requires jumps of three to six orders of magnitude in computational capacity beyond today’s machines. Because raw physical qubit counts are a vanity metric in the presence of noise, GQI’s Hardware Scaling Model benchmarks industry progress along two orthogonal axes:<br>
+- Computational Qubits: The number of physical qubits available in NISQ/Analog mode, or, much more importantly for long-term value, the number of error-corrected Logical Qubits available for algorithmic use in Fault-Tolerant Quantum Computing (FTQC) mode.<br>
+- Quops (Quantum Operations): Defined as 1 / LER (where LER is the Logical Error Rate). A machine capable of a 10-6 logical error rate can execute one million reliable quantum operations (1 Megaquop) before a logical failure ruins the calculation.<br>
+There is no single “breakthrough” that any vendor could announce in the near term to change this picture.<br>
+The Six GQI Quantum Computing Eras<br>
+GQI slices the hardware roadmap into six successive eras, where each step represents roughly a 1,000x (three-order-of-magnitude) leap in reliable operational depth:<br>
+| GQI Quantum Era | Operational Depth (1/LER) | Typical Logical / Comp. Qubits | Base-Case Horizon | Technical & Commercial Reality | <br>
+|---|---|---|---|---|<br>
+| 1. Pioneer Era | < 103 ops | 10–100 Physical Qubits | Pre-2025 | QEC not feasible; entirely classically simulable. Cloud access for basic education and toy circuits. | <br>
+| 2. Intermediate – Kiloquop Era | 103 (Kiloquop) | 100+ Physical Qubits (NISQ / Hybrid) | Mid-2020s (Current) | Early NISQ error mitigation and analog/hybrid experimentation; still largely classically simulable. Buys vendor mind-share today. | <br>
+| 3. Early FTQC – Megaquop Era | 106 (Megaquop) | ~50 – 100 Logical Qubits | 2027 – 2029 | The critical “Megaquop Window”. Initial fault-tolerant demonstrations and multi-cycle logical operations. The ante for early FTQC niches and defense PoCs. | <br>
+| 4. Growth – Gigaquop Era | 109 (Gigaquop) | 100 – 1,000 Logical Qubits | 2029 – 2032 | Crossing the classical simulability threshold into indisputable commercial Quantum Utility for specialized materials, chemistry, and complex simulation. | <br>
+| 5. Large Scale – Teraquop Era | 1012 (Teraquop) | 1,000 – 10,000+ Logical Qubits | Early-to-Mid 2030s | Full fault-tolerant utility across broad industrial workloads (catalysts, drug discovery, fluid dynamics) and Cryptographic Relevance (Q-Day / Shor’s Algorithm). | <br>
+| 6. Future Mature – Petaquop Era | 1015+ (Petaquop) | 10,000 – 100,000+ Logical Qubits | ~2040+ | Industrial-scale, high-clock-rate fault-tolerant systems, potentially integrating Quantum RAM (QRAM) and unlocking quadratic-speedup algorithms at scale. | <br>
+The “Secondary Era Access Criteria”: Why Physics Alone Isn’t Enough<br>
+A major pitfall in evaluating quantum roadmaps is assuming that once a vendor demonstrates a logical qubit in a lab, scaling to a Teraquop machine is simply a matter of “copy-pasting” modules. In reality, even if a machine can theoretically reach Teraquop depth, it is commercially useless if it takes three years to run a single algorithm or requires its own nuclear power plant to cool.<br>
+Therefore, to qualify as a viable system within GQI’s era framework, an architecture must satisfy GQI’s Secondary Era Access Criteria:<br>
+- Projected Wall-Clock Run Time: Under 1 day per algorithm execution (making Logical Cycle Speed, ranging from ~1 µs on superconducting/spin lattices to ~10 ms on ion/atom traps, a decisive competitive separator).<br>
+- Physical Footprint: Under 100,000 m3 (data-center deployable rather than facility-prohibitive).<br>
+- Wall-Socket Power Demand: Under 1 GW (and realistically targeting the ~10 MW envelope for commercial data centers).<br>
+- System Build Cost (BOM): Under $10 Billion for flagship national systems, trending toward <$10,000 per logical-qubit-hour by 2035 for enterprise cloud viability.<br>
+2. The Scaling Choke Points: Engineering Across the Stack<br>
+Why is jumping from today’s Kiloquop prototypes to the 2027–2033 Mega-to-Gigaquop Window so challenging? GQI’s technical due diligence across 45+ major capital transactions shows that delivering a million-physical-qubit fault-tolerant system requires simultaneous 10x to 50x engineering improvements across the stack:<br>
+- The QEC Overhead Trap & Code Innovation: Under the “Standard Model” of planar Surface Code error correction, achieving ~1,000 logical qubits requires a brutal ~1,000:1 physical-to-logical qubit overhead (plus magic-state distillation factories for non-Clifford gates), pushing system requirements into the 1 million to 20 million physical qubit range. To slash this overhead down to 20:1 to 250:1, the industry is racing to commercialize next-wave codes, specifically Quantum LDPC (qLDPC) codes (such as bivariate bicycle and SHYPS codes), Noise-Biased Bosonic (Cat) codes, and Floquet codes.<br>
+- The Real-Time Decoder Latency Bottleneck: Error correction only works if the classical control system can read error syndromes and compute corrections faster than errors accumulate in the qubits. For fast-cycle modalities (Superconducting and Silicon Spin), this imposes a strict reaction-time ceiling of < 10 µs (and ideally sub-microsecond) at code distance d ≈ 20. Standard CPUs cannot keep up; scaling requires dedicated FPGA clusters and custom Cryo-ASIC decoders (using Union-Find or Belief-Propagation + OSD algorithms).<br>
+- The Control Plane & Thermal Wall: Sustaining 10,000+ qubits inside a dilution refrigerator at 20 mK hits a hard physical wall in coaxial wiring density, passive/active heat loads, and Helium-3 (He-3) supply constraints. Bridging this gap requires moving control electronics inside the cryostat via Cryo-CMOS (at 1K–4K) or Single Flux Quantum (SFQ) logic, or utilizing room-temperature optical/UHV plumbing (Photonics, Neutral Atoms, Trapped Ions), which in turn face their own bottlenecks in laser power, optical switch loss budgets, and Thin-Film Lithium Niobate (TFLN) foundry lead times.<br>
+- The Interconnect & Transduction Lag: Because single monolithic chips saturate at 2,000 to 10,000 qubits for most modalities, scaling to the Teraquop era forces a transition to Modular / Distributed Quantum Computing (DQC). While microwave flex-couplers are unlocking near-term clustered systems, long-range modular scaling requires optical links capable of delivering >10,000 Bell pairs per second at >99% fidelity, a milestone that remains at low TRL for microwave-to-optical transduction.<br>
+3. Scenario Pathways: It’s Not a Single Timeline, It’s a Forking Road<br>
+Because technical breakthroughs in QEC, decoding, and interconnects are probabilistic, GQI never models the quantum market as a single deterministic line. Instead, the GQI Quantum Market Model (QMM) evaluates progress across diverging Scenario Pathways anchored around the hardware eras:<br>
+- QC-Bull Pathway (“Broad-Early FTQC” & “Turbo FTQC”): Next-generation qLDPC or bosonic codes, high-fidelity 10k-qubit modules, and modular couplers clear the scaling choke point on schedule. Megaquop systems arrive in 2027–2029, unlocking broad early FTQC workloads in the early 2030s and transitioning into high-clock-rate Turbo FTQC after 2040.<br>
+- Base / “Eye-of-the-Needle” FTQC: Only a narrow subset of use cases with small data input/output footprints and massive exponential speedups (such as specialized quantum chemistry, catalyst simulation, and cryptanalysis) clear the economic and clock-speed bar in the 2030s, while broader optimization and machine learning wait for later architectural generations.<br>
+- QC-Bear Pathway (“Hard Quantum Winter” / Classical Competition): Hardware hits a prolonged engineering wall at the module/interconnect boundary, while classical AI superchips and quantum-inspired tensor networks leapfrog shallow NISQ circuits. If quantum fails to hit the Megaquop window by 2030, private venture capital contracts sharply, freezing commercial progress outside of sovereign defense programs.<br>
+- Orthogonal Accelerators (Network-Led & Accelerated Military/Q-Safe): Even if universal compute timelines slip, sovereign defense imperatives, such as Accelerated Military Quantum Sensing (QS) adoption, PQC Shocks (sudden cryptographic vulnerabilities), or Quantum-Enabled Networks, shift revenue pools earlier into communications and sensing.<br>
+4. The GQI Quantum Market Model (QMM): Where the Money Actually Flows<br>
+To translate these technical scenarios into investor-grade financial projections, GQI built the Quantum Market Model (QMM), a bottom-up and top-down Monte-Carlo engine (>10,000 draws) that serves as the industry’s quantitative bridge between quantum physics and boardroom finance.<br>
+How the QMM Engine Works<br>
+Rather than scraping press releases, QMM cascades market value through six rigorous analytical layers:<br>
+- Use-Case Engine: Evaluates 22+ core use-case groups (spanning up to 100 granular sub-use cases: 60 in Quantum Computing, 32 in Quantum Sensing, and 8 in Quantum Safe) and attaches sector-specific “Value-at-Stake” performance multipliers.<br>
+- Era Clock: Synchronizes each use case with the exact Quop hardware era required to make it technically viable.<br>
+- Scenario Levers: Applies macro adoption curves (QC-Bear, Base, Bull, Broad-Early FTQC) to generate year-by-year Total Addressable Market (TAM) curves.<br>
+- Value-Chain Allocator: Splits headline demand across 18 to 20 supply-chain segments (QPU hardware, cryogenics, control electronics, midstack compilers/decoders, cloud PaaS, professional services, etc.) to calculate the quantum industry’s Service Addressable Market (SAM).<br>
+- Geographic Allocator: Weights sovereign funding, IP localization, and geopolitical alliances to distribute demand across major global blocs.<br>
+- Share-of-Market (SOM) Estimator: Models company-level revenue capture based on roadmap lead/lag and stack integration.<br>
+Headline QMM Numbers: Reality vs. Consultancy Hype<br>
+GQI’s QMM exposes a stark contrast between near-term reality and long-term transformative scale, a classic manifestation of Amara’s Law (“We tend to overestimate the effect of a technology in the short run and underestimate the effect in the long run”):<br>
+- Today’s True Pure-Play Baseline (2026): While generalist consultancies claim the current quantum market is 10B–15B by padding figures with classical cloud credits and IT consulting, GQI’s strict filtering places the current pure-play global quantum market (hardware, software, sensing, and communications) at $1.8 Billion to $2.2 Billion.<br>
+- The 2035 Strategic Horizon (Industry SAM): As systems cross from the Megaquop (2027–2029) to the Giga/Teraquop eras in the early 2030s, QMM projects the quantum industry’s Service Addressable Market (SAM) to reach $116 Billion by 2035 in the Base Case ($95 Billion in the Bear Case), with upside to >$400 Billion on an accelerated “Broad-Early FTQC” Bull trajectory.<br>
+- The 2050 Long-Term Horizon (Annual End-Use Value): Under QMM’s central QT-Bull pathway, quantum technologies generate >$1 Trillion in annual economic value by 2050 (with upper-bound full-saturation models across all 100 use-case groups reaching up to $2.3T – $3.0T p.a.). In the central $1T+ annual value model, Quantum Computing drives the lion’s share at ~$880 Billion, followed by Quantum Sensing at ~$110 Billion (up to $280B in expanded dual-use scenarios) and Quantum-Safe Cryptography at ~$70 Billion.<br>
+The Value-Capture Split: End-Users vs. The Quantum Industry<br>
+One of the most critical QMM findings for venture and private equity investors is who actually captures the economic value created by quantum computing:<br>
+| Value Bucket (2050 Central QT-Bull) | Annual Value Captured | Share of Total Value | Core Segments & Sectors Included | <br>
+|---|---|---|---|<br>
+| The Quantum Industry Value Chain (SAM) | ~$280B – $290B p.a. | ~27% | Across 18–20 supply-chain segments: QPU modules, cryogenics, control racks, QEC decoders, midstack compilers, algorithms, and managed QaaS/PaaS. | <br>
+| End-Use Industry Verticals (TAM Uplift) | ~$780B – $830B p.a. | ~73% | Accrues directly to end-user enterprises across 7 to 11 verticals via operational optimization, new drug/material IP, and financial alpha: Chemicals & Materials, Life Sciences, Financial Services, Advanced Industries, Manufacturing, Energy & Resources, Transport & Logistics, and Security & Defense. | <br>
+The Investor Takeaway on Value Migration Across Eras:<br>
+In the near term (2025–2032), roughly 40% of quantum industry spend is concentrated in three foundational lines: core QPU modules, cryogenic/control components, and managed QC services. However, QMM reveals a crucial inflection point between 2030 and 2035: once Megaquop and Gigaquop hardware matures, spend pivots sharply toward midstack software (compilers, QEC tooling, OS kernels) and vertical applications, which overtake raw hardware revenue and lift blended gross margins from ~20% (hardware-only) toward 55%–65% (software- and services-rich platforms). Hardware vendors that fail to integrate upward into the midstack risk severe share-of-market (SOM) decay after 2033 as competing platforms reach logical-qubit parity.<br>
+Geopolitical & Regional Allocation: A Tri-Polar Market<br>
+Because quantum computing and sensing are inherently dual-use technologies with direct national security implications (from breaking RSA-2048 encryption on Q-Day to GPS-denied navigation and “Quantum Glasshouse” sensor threats), sovereign investment heavily shapes regional market access.<br>
+Discounted at 3.5%, QMM projects that lifetime Net Present Value (NPV) economic gains are highly concentrated across three dominant geopolitical poles, followed by specialized allied hubs:<br>
+- United States ($8.9T – $10.0T NPV): Anchored by bipartisan federal backing, DARPA QBI’s rigorous fault-tolerant verification stages, tech hyperscalers, and deep late-stage capital markets.<br>
+- China ($7.9T – $9.0T NPV): Driven by state-directed infrastructure spending ($16B+ in announced public initiatives) and domestic supply-chain localization across superconducting, photonic, and QKD networks.<br>
+- European Union ($5.0T – $6.0T NPV): World-class scientific output and strong public funding ($9.6B+ across EU and member states like Germany and France), though currently constrained by a private venture capital commercialization gap (where private QC dollars trail the US by roughly 1 to 9).<br>
+- Strategic Allied Blocs: High-impact innovation pockets in the UK, Australia, and Canada (reinforced by AUKUS Pillar 2 and Five Eyes collaboration), alongside Japan, South Korea, and Singapore, and emerging sovereign capital deployers in the Middle East (GCC) and India.<br>
+Setting the Stage for Part 3: The Venture Capital Paradox<br>
+The data from GQI’s Hardware Scaling Model and Quantum Market Model presents investors with a striking paradox:<br>
+- On one hand, the addressable market for quantum computing is massive—scaling toward a 116B–400B industry SAM by 2035 and over $1 Trillion in annual economic impact by 2050.<br>
+- On the other hand, to hit the critical 2027–2033 Megaquop Window that switches on that revenue, all eight layers of the quantum tech stack must advance 10- to 50-fold simultaneously—yet the vendor ecosystem is fragmented into under-capitalized silos, and late-stage venture capital faces a Mid-Stack “Valley of Death”.<br>
+How should venture capital and private equity investors structure their portfolios to survive hardware timelines, avoid the “Series B/C squeeze,” capture software-like margins, and exploit the industry’s inevitable consolidation?<br>
+In Part 3 we will examine The Venture Capital & Private Equity Case for Quantum: Atypical ROI, Stack Fragmentation, and the Challenger Roll-Up Pathway. Part 1 establishes the foundational mechanics of quantum computing, how the GQI Quantum Tech Stack operates, the trade-offs across the eight primary qubit modalities, scaling architectures, and the global vendor ecosystem – read the article here. Part 4 explains an Engineering and Investment Deep Dive into Qubit Modalities – read the article here.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-2/" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  
+  <a href="7e1667863d74a757.html" class="prev-next">&larr; The Investor’s Guide to Quantum Computing, Part 1</a>
+  
+  
+  <a href="57413c4b17d55aa6.html" class="prev-next">Every call &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-11-29 05:15 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
