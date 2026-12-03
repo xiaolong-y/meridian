@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>universe gathering in tranquility — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    <a href="1d92e37dce2b6c20.html" title="Colt Technology Services Launches Commercial Layer 1 Quantum-Safe Optical Encryption Services Across 10G–400G Networks">&larr; prev</a>
+    <a href="ebae6b8ca396afbd.html" title="Qarakal Quantum Demonstrates Unconditional 68 ns Superconducting Qubit Reset, Cutting QEC Reset Time 45×">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">universe gathering in tranquility</h1>
+    <div class="article-meta">
+      <span class="article-source">Quantum Frontiers (Caltech)</span>
+      <span>Nicole Yunger Halpern</span>
+      <span>11h</span>
+      <span class="article-category">quantum</span>
+      <span>908 words</span>
+      <span>5 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Despite belonging to the University of Cambridge this fall, I’ve been living far from its Gothic architecture. Imagine turning your back on the city center’s spires and statues. Walk westward for half an hour, and you’ll reach West Cambridge. West Cambridge houses the mathematical sciences in eco-inspired constructions; other science departments in sleek buildings; and scientific guests, in serviceable ones. Yet West Cambridge offers compensation for its lack of Gothic artistry: few crowds, a nature preserve, and modern heating systems.<br>
+Over a century before I encountered West Cambridge, the budding poet Xu Zhimo did. He grew up in China as the son of a Haining businessman. To cap his university studies, Xu studied English literature at King’s College, Cambridge during the 1920s. You can read (a translation of) his impressions for yourself, courtesy of the King’s library:<br>
+In the final stanza, the speaker observes a house from which a “needle of light” extends into the dusk. The quotation contain a metaphor, a comparison that casts one object as another. Needles and light differ from each other: light consists of photons, whereas needles consist of atoms. Needles tend to be silver, whereas houses tend to leak yellow–gold light. In a sense, though, the cottage light is a needle. It shines, it’s narrow, and it pierces (the gloom).<br>
+To crown that comparison with a simile, I posit that metaphors resemble the dualities in theoretical physics. Dualities overran the condensed-matter course I audited during my PhD. The instructor would introduce a physical system, such as a set of magnets that interact with each other. He’d model the system mathematically, then solve the equations that represent the system’s dynamics. Often, the instructor replaced the original model with an equivalent model—for example, a set of two-level atoms.1<br>
+The second model encoded the same physics as the first but featured different mathematical objects. The new math simplified the solution process. Replacing the first physical system and its math, the instructor invoked a duality. Physicists call this replacement a transformation or a mapping.<br>
+Magnets differ from two-level atoms as light differs from needles. The mathematics of two-level atoms differs from that of magnets, as the color of needles differs from the color of cottage light. In some sense, though, the atoms are the magnets. Hence dualities are to theoretical physicists as metaphors are to poets.<br>
+Different dualities, or transformations, bear different names: Jordan–Wigner, Bogoliubov, Kramers–Wannier, etc. I couldn’t predict which transformation my instructor would invoke on any given day. He seemed to pull the right mapping out of a hat.<br>
+How do you know which transformation to use when? I asked.<br>
+He shrugged. Once you use these transformations enough times, you come to recognize which one suits a given problem.<br>
+The answer didn’t satisfy me.2 It portrayed condensed matter as a grab bag of tricks. I preferred the reliability inherited by quantum information theory from the mathematical toolkit of linear algebra.3<br>
+Frank Verstraete and colleagues may have promoted the grab bag to a machine.<br>
+I first met Frank at Caltech during my PhD. Another Preskillite, he’d returned to the ancestral research group for a visit. Frank had gained renown for figuring out how to represent certain quantum states efficiently on classical computers. His work relied on the mathematical toolkit of tensor networks, which represent quantum states with diagrams. Today, Frank works at the University of Cambridge, where he’s co-organizing a mathematics program in which I’m participating. He explained his duality research over lunch.<br>
+Frank, his group, and others have constructed machinery for mapping one quantum many-body system to others. The mapping relies on three mathematical toolkits. One consists of tensor networks; and another, of symmetries. We can identify a symmetry by asking, for example, do all points within the system look identical? If they do, the system has translational symmetry. If you flip the system up-side down, does the result look like the original system? If so, the system has inversion symmetry.<br>
+The third mathematical toolkit is category theory. Category theory exposes the structures of, and relationships between, ideas. The subject describes several other subjects, such as logic; computer science; and resource theories, information-theoretic constructs that I’ve blogged about many times. The answer to Life, the Universe, and Everything seems not to involve category theory; but I suspect that the question does.<br>
+I haven’t digested the duality program enough to satisfy my PhD-era self. For example, the program can map a physical system to not just one other, but multiple others. (Similarly, one can compare a ray of light not only to a needle, but also to a tongue, a blade, and more.) How do you identify the most useful mathematical metaphor—the one that can simplify your solution process most?<br>
+The duality program’s complexity doesn’t surprise me: students are still developing the program in their PhD theses. And as Xu wrote, all of the sky is a mixed-star mosaic.<br>
+With thanks to Frank for introducing me to the duality program; Weronika Wiesiolek for answering many questions about it; and the Isaac Newton Institute for Mathematical Sciences and King’s College, Cambridge for their hospitality.<br>
+1A two-level atom can have one of only two possible amounts of energy.<br>
+2Not to cast aspersions upon the instructor. Caltech professors may enjoy better reputations for their research than for their teaching, but many break the stereotype. See this post and this post if you don’t believe me.<br>
+3I so adore algebra that I’ve waxed lyrical about algebra in multiple speeches.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://quantumfrontiers.com/2026/12/02/universe-gathering-in-tranquility/" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  
+  <a href="1d92e37dce2b6c20.html" class="prev-next">&larr; Colt Technology Services Launches Commercial Layer 1 Quantum-Safe Optical Encryption Services Across 10G–400G Networks</a>
+  
+  
+  <a href="ebae6b8ca396afbd.html" class="prev-next">Qarakal Quantum Demonstrates Unconditional 68 ns Superconducting Qubit Reset, Cutting QEC Reset Time 45× &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-03 19:16 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
