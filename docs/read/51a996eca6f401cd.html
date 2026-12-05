@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BQP lives another day! — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    
+    <a href="fa8cb906cafe4a31.html" title="U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&amp;D Partnerships Call Open to Quantum-AI and Modeling Teams">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">BQP lives another day!</h1>
+    <div class="article-meta">
+      <span class="article-source">Shtetl-Optimized</span>
+      <span>Scott</span>
+      <span>4h</span>
+      <span class="article-category">quantum</span>
+      <span>758 words</span>
+      <span>4 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>BQP lives another day!<br>
+Yesterday Martin Shkreli (the “pharma bro”) posted on X that OpenAI was sitting on a proof of P=BQP, with astronomical constants. Apparently, Shkreli’s announcement singlehandedly caused the valuations of quantum computing companies to go down by about a billion dollars (note that Shkreli is a short-seller of quantum computing companies). Shkreli excitedly texted me this “news” shortly before he went public with it, but I declined to believe it without at least a source at OpenAI, which Shkreli said he had but wouldn’t reveal to me.<br>
+For those tuning in from home, BQP means Bounded-Error Quantum Polynomial-Time: roughly speaking, the class of decision problems solvable efficiently by a quantum computer. In some sense, BQP is the central object I’ve studied for almost 30 years. Shor’s epochal discovery of 1994 was that factoring and discrete logarithms (technically, when rephrased as decision problems) are in BQP. Meanwhile, P is the class of decision problems solvable efficiently by a classical computer. P=BQP would mean that every BQP problem was also a P problem—so in particular, Factoring and other cryptographically relevant problems could be solved in classical polynomial time. Such a shocking result would surely at least somewhat decrease the interest in building scalable quantum computers (though, contrary to a common misconception, P=BQP wouldn’t eliminate all superpolynomial quantum advantages, in particular for simulating quantum systems, unless it was accompanied by the stronger results PromiseP=PromseBQP and SampP=SampBQP).<br>
+Anyway, ’twas not to be. Last night, my friend Dan Roberts at OpenAI tweeted an explicit denial that OpenAI had any proof of P=BQP. Shkreli, in response, tweeted that he doesn’t “even know what these letters or ‘complexity classes’ mean,” and “woke up, got a phone call, and reported what [he] heard.” Ironically, Shkreli once boasted to me that he had four copies of my Quantum Computing Since Democritus in his prison cell with him, when he was there for securities fraud and conspiracy. I’m sad that he apparently didn’t read them!<br>
+I had actually been hearing rumors of “P=BQP proved at the labs” for weeks, but unlike rumors of weaknesses in deployed cryptography, I never attached very much credence to the P=BQP rumors. A major reason, for me, was a strange little detail: namely, P=BPP and BPP=BQP would both be epochal discoveries, where BPP is probabilistic polynomial time. While P=BPP would be entirely expected and BPP=BQP would be unexpected (I’ve given it 30% odds), both would be very hard to prove, and neither would obviously help with the other. So, why were they being packaged together?<br>
+From that, I deduced that the exact statement had almost certainly been distorted in a game of Telephone. But if so, then why not distorted all the way from “some cryptanalysis advance that does something classically that was only previously known to be doable quantumly,” which always seemed the likeliest thing, just on priors?<br>
+Today (Saturday), literally while I was writing this post, OpenAI and Anthropic published a joint statement explicitly affirming that they indeed found new weaknesses in currently deployed cryptography, separate from the weakness that Anthropic reported in NIST’s post-quantum standards (so, most likely affecting some subset of elliptic curve cryptography, RSA, and Diffie-Hellman). OpenAI and Anthropic say that the weaknesses are “not an immediate threat to the public,” and that they’ve been working closely with the US government and “are not publishing our methods or exact discovery timelines.”<br>
+If anyone is confused about the differences between what Shkreli did and what I did, I’d suggest that there were three main ones:<br>
+- I openly acknowledged my sources of uncertainty from the beginning (“yes, I’ve indeed heard rumors, but they may have gotten distorted and I don’t know the full extent of what the labs proved”).  Shkreli boasted total confidence.<br>
+- I was deeply shaken by the backlash to what I’d shared, and rushed to post clarifications and ward off common misinterpretations as soon as I saw them.  Shkreli, by contrast, seemed amused by people calling him a liar or demanding better evidence.<br>
+- Perhaps not completely irrelevantly, I was right. As they’ve now publicly disclosed, the frontier labs really were sitting on bombshell results that affect currently deployed cryptography. Though condemned and ridiculed by a social media mob for “crying wolf,” I reluctantly stood my ground until the wolf showed up at the door, an experience that permanently changes anyone who’s undergone it at least once. Shkreli, by contrast, was wrong. The labs did not have any proof of P=BQP.<br>
+Update: For more, as usual with anything related to AI, read Zvi.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://scottaaronson.blog/?p=10454" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  <span></span>
+  
+  <a href="fa8cb906cafe4a31.html" class="prev-next">U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&amp;D Partnerships Call Open to Quantum-AI and Modeling Teams &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-05 23:46 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
