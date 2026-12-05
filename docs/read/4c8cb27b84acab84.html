@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    
+    <a href="78dedd59cb8013a5.html" title="Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5×">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman</h1>
+    <div class="article-meta">
+      <span class="article-source">Shtetl-Optimized</span>
+      <span>Scott</span>
+      <span>6h</span>
+      <span class="article-category">quantum</span>
+      <span>2961 words</span>
+      <span>15 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman<br>
+Now that things have calmed down for maybe a day or two on the AI cryptocalypse front (though I don’t want to jinx it), it’s time to return to your regularly scheduled programming, about the AI mathocalypse.<br>
+Rocco Servedio, Ran Canetti, and Yuval Rabani have asked me to advertise a survey of the CS theory community about how FOCS, one of our two premier conferences, should evolve to meet the needs of our post-superhuman-theorem-prover world. Please fill it out!<br>
+Meanwhile, today I’m honored to host a guest post by a longtime friend and colleague, Princeton University’s Mark Braverman, on the theme of a final stronghold for human mathematicians: namely, imposing our will about what math is interesting and should be done and talked about. It’s Mark, not me, who’s “imposed his will” about what to say here, but I found good food for thought in every paragraph. Enjoy, and share your thoughts in the comments!<br>
+What We Will to Happen: Agency and ownership in mathematics when proofs are cheap<br>
+Mark Braverman<br>
+I. From “What Will Happen” to “What I Will to Happen”<br>
+Recent AI results in mathematics – including proofs of the Generalized Riemann Hypothesis and problems of similar stature – have produced an odd mood among math and theoretical computer science researchers. Normally, advances at that level bring straightforward excitement. Lately, the reaction has been a mix of fascination and unease, made sharper by the fact that AI capability and adoption are still accelerating.<br>
+Most conversations about this shift revolve around a passive question: What will happen to mathematics? It sounds like a sober, empirical inquiry, but it casts us as spectators, a framing often pressed on mathematicians by outsiders who treat any insistence on human control as denial. But a forecast is not a plan, and neither is a mood. To decide what to do, we have to ask: What do I will to happen?<br>
+It would be nice to say that mathematicians are holding the line, but plenty of people inside the field already talk as if human irrelevance is a settled fact. That kind of resignation is contagious; left unchecked, it saps the collective energy needed to steer the discipline. This essay is meant as a counterweight. The years spent learning to do mathematics are not wasted preparation for a vanished job. They are how we acquired the judgment this next stage will require. Cheap proof generation does not eliminate human agency, but it does mean we have to treat agency, both individual and collective, as a primary responsibility rather than a byproduct of solving hard problems.<br>
+For a long time, these things came bundled together: if you proved a difficult theorem, direction and significance mostly took care of themselves (if far from perfectly). Now that machines can assemble valid proofs at scale, that automatic link has broken, and deciding what the enterprise is actually for has become pressing. Some mathematicians argue that the goal has always been human understanding rather than opaque proof strings. Others view the field more like a competitive sport, where the point is simply to outscore everyone else. Others view joy, education, or applications as primary. Fine, let each camp make its case, and let the community decide how to blend these viewpoints. Arguing over what matters, making those calls, and making meaning out of the work without a “hard” technical signal to guide us are part of our charge, and because cheap execution unsettles both value and meaning well beyond mathematics, how we handle it can serve as a working example for everyone else.<br>
+The stakes extend well beyond our own departments. Twenty years ago, the practical case for mathematics was obvious: society needed mathematicians and mathematically trained people to do fancy engineering and build complex systems. Even if AI turns out to be the last invention we ever need, that need does not disappear. The job simply shifts from building the machinery to keeping humans in charge of it. Governing a world where machines handle most cognitive tasks is impossible if everyone defers blindly to automated outputs. Having human mathematicians and a large number of non-innumerate people scattered across industry, government, and daily life is a form of defense in depth, and sustaining that capacity is core to our job.<br>
+II. Moving the Goalposts Is Our Job<br>
+Taking ownership of the enterprise starts with admitting another core part of our job: assigning value. For decades, the math community could pretend it was purely in the business of solving technical puzzles, and tended to sweep questions of taste, prestige, and internal norms under the rug – or, worse, treated them as illegitimate or an embarrassing afterthought. Judgment could mostly be outsourced to a familiar scoreboard: a lemma or a program mattered if it pushed toward a well-established goal or cracked a notoriously hard barrier (though someone still had to set those goals; good ones rarely came scribbled on the margins of a 17th-century manuscript ). Once machines can clear technical barriers on demand, that insulation is gone. Deciding what counts as good research and which questions are worth talking about becomes a central part of the work.<br>
+Doing that job well means getting comfortable with moving the goalposts. This is not a technical contest to stay ahead of what AI can generate, even when it comes to proposing good questions; we can use AI to help explore and evaluate, but a machine cannot decide what matters to us. The point is categorical: humans are the ultimate reference point, not a runner being chased. When AI capabilities advance fast, we have to keep deciding what we find worthwhile in mathematics, and why, while accepting that taking responsibility for those judgments is difficult and not always comfortable.<br>
+Recalibrating what we reward is often dismissed from the outside as defensive goalpost-shifting, as if mathematical importance were a physical constant rather than a human judgment. Logically, every true theorem resolves to True, and most theorems have no direct practical application. Their significance comes from the value we assign to them. If someone invented alchemy at noon, nobody would accuse appraisers of moving the goalposts when the value of an ounce of gold collapsed by dinner. Updating how we value proofs (separate from human effort that went into them!) when raw proof generation becomes cheap is not hypocrisy. Nor does abundant machine output make human research meaningless: whether we pursue it for insight, for the sport of solving, or for the joy of the craft, value lives in human engagement rather than raw output, and a community can only serve as a credible reference point when plenty of people are actively doing the work. Assigning value is both our right and a core responsibility – one we now have to take seriously.<br>
+III. Separating the Two Claims for “Research Math Is Finished”<br>
+Once we accept that assigning value is a core part of our job, it becomes much easier to cut through the outside (and inside?) chatter claiming that research mathematics is finished and should pack up and go home. That dismissal bundles together two completely different complaints: one about economic resources, and one about social prestige. Separating them clarifies both.<br>
+Take the resource complaint first: the worry that society is wasting money supporting academic mathematicians. Outside critics rarely press this seriously, yet civic-minded mathematicians often fall for it. In reality, the entire US academic mathematics research community numbers roughly 8,000 people, about twice the 4,000 “General and Operations Managers” in paper wholesaling (the job title of Michael Scott, the boss from The Office in Dunder Mifflin Paper Company), and comparable to the 6,000 corporate “Training and Development Managers” (the people sending Michael to leadership workshops). A non-serious fiscal objection calls for unserious arithmetic: you could make Michael Scott marginally more effective, or train him a little less, and get similar savings without touching mathematics, to say nothing of the teaching and service those 8,000 people already provide.<br>
+That leaves the second complaint, which is rarely stated plainly: irritation over the prestige mathematicians enjoy, paired with a growing fear inside the field that machines will strip that standing away. Our job is to build a useful, intellectually serious community whose members find meaning in the work. If someone is salty about the prestige such a community holds, tough. Benchmarks do not automatically revoke it either. Prestige, both internally in what we celebrate as deep work and externally in the regard society gives to hard-won mathematical judgment, is humanity’s to confer. It is a human social practice, not a mechanical prize. We have no obligation to post a static rulebook freezing how we assign credit and status, though we must keep developing those standards thoughtfully so that prestige tracks genuine intellectual ownership in the service of human goals, rather than legacy habits.<br>
+IV. Absorbant Questions and Rapidly Increasing Intelligence<br>
+Staying relevant does not require abandoning pure mathematics or theoretical computer science for AI alignment, benchmarks, or applied machine learning. You can still work on foundational questions; what changes is how you frame them.<br>
+If you organize a research program around closed, target-shooting tasks – prove bound X for object Y – then a thousandfold increase in automated proof power simply liquidates your queue. If, instead, you organize your work around open-ended questions of the form “I wonder if…”, or “I wonder what…”, stronger proof tools do not close the subject – they give you more leverage. A question like that can absorb a thousandfold increase in machine intelligence without being “solved”, because the point is to map out how a phenomenon works rather than check off a single theorem.<br>
+Two examples from my own work show what I mean – not because the papers themselves are special, but because neither is the sort of question a faster theorem-prover simply finishes off.<br>
+The first grew out of asking: I wonder if modern local optimization heuristics – things like gradient descent – can be generically turned into truthful mechanisms without money? In settings like voting, lottery allocation, or matching, classical mechanism design usually assumes exact optimization, whereas real algorithms rely on local search. Whether local heuristics can be wrapped in incentives without replacing the heuristic itself is not a single yes-or-no puzzle; it leads naturally into questions about how online learning, token budgets, and various economic equilibrium notions behave when optimization is only approximate. Having AI tools to test regularizers, check edge cases, develop new algorithms and lower bounds, accelerates that work without exhausting the underlying question.<br>
+The second grew out of asking: I wonder if parallel repetition theorems for multiplayer games (and tensorizing inequalities more generally) – starting with the quantum GHZ game – can be proved using nothing more than repeated applications of the Cauchy-Schwarz inequality? Here, the initial motivating use case – exponential decay for the repeated GHZ game – had already been proved in 2023 using heavier machinery from additive combinatorics. The point of revisiting it was not to knock down a fresh open conjecture, but to see how close direct Cauchy-Schwarz arguments could get to a preexisting theorem. AI tools make that kind of exploration noticeably easier, letting you test candidate inequality chains on small examples and track down relevant literature, explore and suggest new connections etc. In this case, pushing that question with help from AI tools led to a cleaner (I think!) recent proof with Dor Minzer covering all k-player XOR games.<br>
+Notice what kind of human judgment that second example actually involves. It is more dramatic to talk about grand philosophical clashes between “human understanding” and “pure competitive sport”. In practice, most mathematical judgment is much more specific: deciding whether a direct Cauchy-Schwarz proof is “better” than an additive-combinatorics one, and whether the connection would be nicer if it were two-way. That choice is a matter of taste. Exercising taste – and defending why one way of seeing a theorem is better than another – is the entire point. (And for what it is worth, I still think I am right about Cauchy-Schwarz-based proofs being better, though information-theoretic ones might be even nicer!)<br>
+Cheap proof power lets us take on exploratory questions and calculations that used to look too time-consuming to touch, provided we still bring the taste and curiosity ourselves.<br>
+V. Advice to Junior Researchers, and a Blueprint Against Meaninglessness<br>
+If ownership is becoming the central job of the field, that changes what it means to enter mathematics right now as an undergraduate, PhD student, or postdoc. Under the old apprentice bargain, you spent years proving your technical chops by cracking hard problems and publishing strong papers, and only later (often a few years into a faculty job, if ever) realized that your real job was developing taste and deciding what the subject ought to look like. That timeline no longer works, which is not all bad: the old regime routinely trapped clever people who excelled at solving puzzles before discovering, years in, that they hated actual research. Four habits now matter much earlier than they used to:<br>
+- Cultivate taste early. Do not treat problem selection and conceptual judgment as luxuries to be deferred until after tenure. Pay close attention to why certain theorems are satisfying, which formulations clarify a phenomenon, and which questions are sterile even when they are hard.<br>
+- Learn to will things. Develop a point of view on what mathematics should be in your corner of the field. Determine which directions are worth pursuing, which techniques get to the heart of things, and what you want to see built. Standard training often left this implicit, even though it was usually what separated good researchers from great ones; now you cannot afford to leave it out.<br>
+- Be a source, not a sink, of existential energy. If you came into mathematics primarily to feel smart, pause and ask what you are bringing to the table to make it a fair exchange with the community. Previously, a junior researcher could offer raw technical virtuosity: cracking hard problems and executing intricate proofs that genuinely required rare talent in return for membership and validation. Now that frontier systems can exceed that kind of problem-solving firepower, showing up mainly to have your cleverness confirmed no longer constitutes a contribution – unless you are simultaneously helping to will and sustain a community where that remains the shared deal. Of course the same applies to those of us who are more senior, where it is less advice than a baseline expectation.<br>
+- Accept that this expectation is fair. The people we admire most for their mathematics are not always the ones whose example could sustain a community, and an intellectual enterprise only stays alive because its members actively put energy into it. Wanting colleagues who bring positive energy, curiosity, and direction to the field, including when hiring and evaluating, is basic reciprocity, not hypocrisy.<br>
+I have tried to live by all four of these myself, and I routinely share the first two as explicit advice with students and junior colleagues, with the usual mixed results of any career advice.<br>
+VI. Conclusion<br>
+On the collective side, successfully maintaining and defending our institutions, both against technical encroachment and by explaining their purpose and value to society at large, is a core, critical function, not an afterthought. The practical mechanics of refereeing, judging and assigning research grants, filtering volume, and evaluating candidates will take time to settle, but the community will work them out. None of those mechanics will matter unless we take institutional stewardship seriously.<br>
+Loss of agency is itself a series of decisions, both personal and institutional. When machines make cognitive passivity effortless, existential fading becomes the new sedentary lifestyle. Nobody needed to track ten thousand steps when physical exertion was built into daily survival; once convenience removed the friction, staying physically capable became a deliberate practice. Intellectual ownership works the same way: once friction disappears, sanity and agency must be intentionally maintained.<br>
+Part of doing that on purpose is refusing to jettison the solitary virtues we admired in a great mathematician five years ago: deep technical command, sharp intuition, and a healthy competitive drive to crack hard problems. Unlike communal traits like mentorship and generosity, these are tempting to discard when machines make them look redundant, especially since some people used to be jerks about them. Keep those virtues anyway; just drop the jerk behavior. Without firsthand technical mastery, you lose the intuition required to exercise real taste or will over the field.<br>
+If we get this right, the mathematical community will not be a closed profession defending old turf against better tools. We can use this moment as a coordinating device to build a healthier, more purposeful research culture than the one we had before, and give the rest of society a working example of how humans keep hold of purpose, taste, and control when execution becomes cheap.<br>
+Acknowledgments and AI Use<br>
+I am grateful to my students and colleagues Itai Ashlagi, Amrit Daswaney, Dor Minzer, Stephen Newman, Eric Xue, Matt Weinberg, and Or Zamir whose comments sharpened this piece. I used Google Gemini extensively to help synthesize their feedback, my own rough notes, and relevant ideas from two earlier essays on AI, economics, and institutions (available at https://mbraverm.princeton.edu/research/writings/). The process ended up bringing the essay full circle. During final edits, Google Docs’ grammar checker flagged two core phrases and proposed the replacements below: recommending changing “What do I will to happen?” to “What will happen?” and “Learn to will things” to “Learn to do things”:<br>
+Swearing off AI tools is neither necessary nor sufficient for keeping hold of your judgment. Even an everyday spell-checker will try to wrestle you for your will. Eternal vigilance is the price of agency.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://scottaaronson.blog/?p=10448" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  <span></span>
+  
+  <a href="78dedd59cb8013a5.html" class="prev-next">Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5× &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-05 00:33 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
