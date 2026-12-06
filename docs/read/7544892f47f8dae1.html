@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rigetti Computing Research Shows QAOA Navigates Spin-Glass Optimization Landscapes Without Exploiting Classical Parisi Structure — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    <a href="5babfb637f56cac3.html" title="Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC">&larr; prev</a>
+    <a href="c8b2a627673a5a4a.html" title="Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">Rigetti Computing Research Shows QAOA Navigates Spin-Glass Optimization Landscapes Without Exploiting Classical Parisi Structure</h1>
+    <div class="article-meta">
+      <span class="article-source">Quantum Computing Report</span>
+      <span>Mohamed Abdel-Kareem</span>
+      <span>4h</span>
+      <span class="article-category">quantum</span>
+      <span>403 words</span>
+      <span>3 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Rigetti Computing, Inc. (Nasdaq: RGTI) has published a theoretical study examining how the Quantum Approximate Optimization Algorithm (QAOA) navigates frustrated Sherrington-Kirkpatrick (SK) spin-glass models, a canonical benchmark for hard combinatorial optimization. Supported in part by the U.S. Department of Energy’s Superconducting Quantum Materials and Systems (SQMS) Center at Fermilab, the work investigates how high-depth QAOA circuits steadily lower problem energy without relying on the problem-specific structural maps exploited by specialized classical solvers.<br>
+| Optimization Trajectories on the Sherrington-Kirkpatrick Spin-Glass Landscape |  |  | <br>
+|---|---|---|<br>
+| Optimization Approach | Search Mechanism | Overlap Geometry & Scaling Behavior | <br>
+| Thermal Classical Sampling (Simulated Annealing / Gibbs) | Temperature-annealed stochastic search across configuration space | Enters broken-symmetry Parisi spin-glass phase below critical energy density −1/2; samples exhibit strong mutual overlap | <br>
+| Structure-Informed Classical (Approximate Message Passing / Hessian Ascent) | Exploits analytic cavity, TAP, and Parisi equations of the SK model | Constructs near-optimal configurations in polynomial time by directly leveraging problem-specific overlap organization | <br>
+| Typical QAOA Samples ( arXiv:2611.23645, evaluated to p=13 & N≤28) | Parameterized quantum interference across alternating cost and mixer layers | Mean energy crosses −1/2 by depth p=4, yet typical bitstrings remain macroscopically uncorrelated (q=0) with susceptibility growing as χp ~ p1.5 | <br>
+| Low-Energy QAOA Tail (Energy-tilted probe, p=1–7) | Exponentially reweighted rare outputs below critical threshold ηc(p) | Exhibits continuous Parisi phase transition with SK critical exponents; energy gap to typical samples narrows as ΔEc(p) ~ p−0.8 | <br>
+Prior infinite-size evaluations using spin-boson mappings by JPMorganChase and Argonne National Laboratory established that QAOA energy converges toward the Parisi ground-state benchmark as circuit depth grows, reaching within roughly 2.2% at depth 160. To determine how the quantum state traverses rugged energy barriers to reach those energies, Rigetti researchers introduced a coupled-replica overlap probe in the thermodynamic limit, pairing two independent bitstring samples via a conjugate source field alongside exact state-vector simulations.<br>
+The findings show that QAOA follows a distinct trajectory from both thermal annealing and structure-exploiting classical heuristics, approaching the Parisi energy floor before Parisi overlap geometry becomes typical. The authors note that testing whether semiclassical approximations follow the same energy-to-geometry trajectory, and whether this map-free navigation extends to non-spin-glass optimization and neural-network loss landscapes, could sharpen future benchmarks for quantum advantage.<br>
+Read Rigetti’s overview on Medium here, view Rigetti’s news summary here, and access the full preprint on arXiv here.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://quantumcomputingreport.com/rigetti-computing-research-shows-qaoa-navigates-spin-glass-optimization-landscapes-without-exploiting-classical-parisi-structure/" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  
+  <a href="5babfb637f56cac3.html" class="prev-next">&larr; Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC</a>
+  
+  
+  <a href="c8b2a627673a5a4a.html" class="prev-next">Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-06 05:31 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
