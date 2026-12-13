@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    <a href="dc348a2789eb6cd7.html" title="NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects">&larr; prev</a>
+    <a href="3b1df2e3b2bb9cf2.html" title="University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors</h1>
+    <div class="article-meta">
+      <span class="article-source">Quantum Computing Report</span>
+      <span>Mohamed Abdel-Kareem</span>
+      <span>4h</span>
+      <span class="article-category">quantum</span>
+      <span>444 words</span>
+      <span>3 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Researchers at the Max Planck Institute of Quantum Optics (MPQ), Ludwig-Maximilians-Universität München (LMU Munich), and the Technical University of Munich (TUM) have demonstrated an experimental platform that couples an optical tweezer array of individual rubidium-87 atoms simultaneously to a high-finesse optical cavity and to interacting Rydberg states at the same spatial location. Published in Physical Review X, the work addresses a long-standing hardware bottleneck for neutral-atom quantum computing by uniting local multi-qubit Rydberg interactions with a strong-coupling atom-photon interface inside a single apparatus.<br>
+| MPQ / LMU / TUM Cavity-Coupled Rydberg Array Measured Benchmarks |  |  | <br>
+|---|---|---|<br>
+| Subsystem | Measured Parameters | Performance & Fidelity | <br>
+| Optical Tweezer Array | Up to 49 traps at 1015 nm (NA 0.6 objective, ~1.2 mK trap depth) | 99.988(3)% imaging fidelity, 99.88(2)% survival probability, 322(3) s trap lifetime, and 99.2(3)% single-qubit Raman π-pulse fidelity | <br>
+| Near-Concentric Optical Cavity | 19.6(2) mm mirror separation, 780 nm probe, finesse 7.0(1)×104, linewidth κ = 2π×110(2) kHz | Single-atom coupling g = 2π×1.26(2) MHz and cooperativity lower bound C = 9.6(4) in the high-cooperativity regime | <br>
+| Piezo Electric-Field Shielding | Piezoelectric transducers recessed inside a low-outgassing metallic titanium platform | Suppresses electric fields by more than one order of magnitude, holding Stark shifts near 100 kHz up to 125 V | <br>
+| Rydberg Excitation & Blockade | Two-photon transition (420 nm and 1015 nm via 6P3/2) to 53S1/2; blockade radius 5.8 μm | 98.0(4)% π-pulse fidelity at 4.37(2) MHz Rabi frequency and √N collective Rabi scaling for up to N = 4 atoms | <br>
+Integrating Rydberg excitations inside optical resonators has historically been constrained by stray electric fields from nearby dielectric mirror surfaces and the high-voltage piezoelectric actuators used to stabilize cavity length, which perturb highly polarizable Rydberg orbitals. By recessing the cavity piezos inside a grounded titanium vibration-isolation mount, the Munich team shielded the atomic trapping region sufficiently that full-amplitude piezo scans between 20 V and 100 V produced no measurable degradation in coherent Rydberg Rabi oscillations or Ramsey coherence times.<br>
+Operating within the Munich Center for Quantum Science and Technology (MCQST) and the Munich Quantum Valley initiative with support from Germany’s Federal Ministry of Research, Technology, and Space (BMFTR), the platform enables non-destructive dispersive state readout alongside collective W-state entanglement across Rydberg-blockaded tweezer clusters. Combining in-place Rydberg gates with cavity-mediated photonic links provides a hardware foundation for modular neutral-atom quantum processors, mid-circuit error correction, and quantum network nodes.<br>
+Read the peer-reviewed study in Physical Review X here, view the open-access manuscript on arXiv here, and inspect the open experimental dataset on the Max Planck Society’s Edmond repository here.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors/" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  
+  <a href="dc348a2789eb6cd7.html" class="prev-next">&larr; NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects</a>
+  
+  
+  <a href="3b1df2e3b2bb9cf2.html" class="prev-next">University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-13 03:48 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
