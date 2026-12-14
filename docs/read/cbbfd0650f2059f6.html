@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI does science. What becomes of scientists? — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    
+    <a href="f11ba64e7fd5b098.html" title="The Superhuman Era in Quantum Computing Theory">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">AI does science. What becomes of scientists?</h1>
+    <div class="article-meta">
+      <span class="article-source">Quantum Frontiers (Caltech)</span>
+      <span>Rudi B. P. Pietsch</span>
+      <span>2h</span>
+      <span class="article-category">quantum</span>
+      <span>870 words</span>
+      <span>5 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Roughly four years ago, I was sitting in the university library during my master’s degree trying to solve the current problem sheet for a course on quantum information theory, when a friend came up to me and told me about this new large language model that had just been launched. We sat down in the lobby over a cup of coffee and started asking it various questions, with a mix of excitement about it being able to hold coherent conversations, and of utter superiority when it failed at tasks that were trivial to us. My friend joked that one day it might solve my problem sheet. I laughed and went off to study again. Roughly four years later, a formally verified proof of the Riemann hypothesis exists and no human understands it.<br>
+AI is now able to independently solve well-specified, formalized research problems, including my quantum information problem sheet. But it obviously goes further than that. We observe every new generation of frontier AI models effortlessly acing tasks that previous generations were hardly capable of solving. Now, proofs addressing the most celebrated problems in mathematics, such as the Navier-Stokes equation or the Riemann hypothesis, require even the most renowned mathematical experts to reconsider their lifelong research pursuits. As a PhD student in theoretical physics, solving problems with mathematical tools is my main task. So what exactly will become of me (and scientists more generally) when AI is better and faster at this than I could ever hope to be?<br>
+Perhaps the focus of scientific research has to shift. Even when researchers cease to be necessary for determining solutions to a formalized mathematical problem, science needs people both to decide which questions are worth asking in the first place, and people to understand the solutions to these meaningful questions. Over the last few months, together with an interdisciplinary group of researchers from quantum foundations,1 quantum information, quantum gravity, and political science, I have been exploring what scientific research could look like if we took these ideas seriously. The result is a perspective on how scientific communities could navigate some of the challenges that AI poses, outlined in our preprint “Accelerating research through human-AI collaboration: A case study in quantum foundations”.<br>
+We argue that while AI excels at resolving well-specified problems, humans are more capable, even if only temporarily, of articulating research programs. To foster collaboration and avoid redundant research efforts, such as different people prompting AI with the same questions, research communities may gather around mutually agreed-upon research agendas, and, through curated lists of problems, work together with AI systems towards their resolution. Furthermore, we believe that in such a process, credit should be awarded not only for solving problems but also for posing meaningful, well-specified questions, and for making their AI-generated solutions understandable to humans. After all, if an AI agent can solve the Riemann hypothesis without any human understanding the proof, how much of the mathematical knowledge contained in it have we actually gained? What insights could we hope to acquire if we were able to understand it?<br>
+To test these assumptions, we have built a public database, OpenContexts, where everyone can propose problems, comment on them, submit solutions, claim understanding of them, and refute them. It is lightly moderated, has a workflow in which problems are classified as “open”, “under revision” or “solved”, and a set of best practices on how to use it. The database will act as a one-year case study, so we decided to focus on one particular subfield of quantum foundations: generalized contextuality.2 We have put together roughly 50 open questions around three specified research agendas as the starting point of the case study. Now, we encourage the quantum foundations community to contribute to this database, either by posing, addressing, or understanding problems, or by commenting on them or on the proposal more generally through blog posts, which can also be published on the platform.<br>
+After one year, we will examine the results of our case study. We will look at how many problems have been solved, meaning not only that a proof has been verified by Lean,3 but also that humans actually understand the solution. We will examine how much discourse has emerged around problems and their solutions, how much scientific value the database has created, what role AI played in the whole process, and more. And from all of that, we will try to infer what kind of best practices, personal strategies and institutional policies the results of the case study suggest.<br>
+Roughly four years ago, I considered it absurd to imagine an AI solving my quantum information problem sheet. Today, I am wondering what aspects of scientific research I will still be doing myself in another four years. The answer eludes me. I do believe, however, that this uncertainty makes investigating how best to conduct scientific research in an age of capable AI agents all the more worthwhile.<br>
+- Quantum foundations investigates the conceptual and mathematical basis of quantum theory, addressing questions such as what distinguishes quantum physics from classical physics. ↩︎<br>
+- Generalized contextuality provides a framework for investigating the fundamental differences between classical and nonclassical (quantum) physics. ↩︎<br>
+- Lean is a computer program for checking mathematical proofs. ↩︎</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://quantumfrontiers.com/2026/12/14/ai-does-science-what-becomes-of-scientists/" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  <span></span>
+  
+  <a href="f11ba64e7fd5b098.html" class="prev-next">The Superhuman Era in Quantum Computing Theory &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-14 12:07 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
