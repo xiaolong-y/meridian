@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yair Lapid’s speech — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    <a href="06b4e4df82e26d82.html" title="Podcast with Callum Stewart, Principal at Bullhound Capital">&larr; prev</a>
+    <a href="cbbfd0650f2059f6.html" title="AI does science. What becomes of scientists?">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">Yair Lapid’s speech</h1>
+    <div class="article-meta">
+      <span class="article-source">Shtetl-Optimized</span>
+      <span>Scott</span>
+      <span>21h</span>
+      <span class="article-category">quantum</span>
+      <span>2519 words</span>
+      <span>13 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Yair Lapid’s speech<br>
+If you wake up every morning terrified about the relentless advance of AI, what it means about where our civilization is headed, and how many people will yell at you for trying to discuss it … then no surprise if you latch onto any piece of good news that arrives. In that spirit, today I give thanks to the God Who Chooses The Branch of the Wavefunction for being kind enough to deliver a little ray of sunshine through the storm clouds.<br>
+Bibi is out! For however long it lasts, there’s a new, non-corrupt, moderate government in Israel, one that’s saying exactly the things I’d want it to say, and that will hopefully follow up its words with action. This is pure good news, which I’d hope that a huge swath of my readers—both openly Zionist and not—will unreservedly join me in celebrating.<br>
+Yesterday Yair Lapid, Israel’s new foreign minister, gave a remarkable speech to Israel’s diplomatic corps about how the corps will work to restore Israel’s international reputation. I don’t agree with literally every word—sometimes I think Lapid assumes good faith where none exists—but that’s the job of a diplomat, isn’t it? To reach out even to those who march for your destruction. Better him than me. The benefit of extending your hand the way Lapid does here is that, for a few, it will actually work, and for the rest, you learn there was nothing you realistically could’ve done, short of fleeing your home or being slaughtered like so many of your ancestors. And that realization fortifies you with courage like nothing else can.<br>
+I’ve decided to turn over the rest of this post to reprinting Lapid’s speech in full.<br>
+Following October 7th, following the greatest disaster to befall the Jewish people since the Holocaust, following a moment when the entire world sought only to support us: destructive mismanagement and persistent irresponsibility have led to the most severe diplomatic crisis in Israel’s history.<br>
+Every one of you is familiar with this scenario which has played out over the last three years: It is 7:00 AM in Paris, Ottawa, or Canberra – and the phone rings. The local foreign ministry requests your presence for an urgent meeting.<br>
+In the car on your way there, you anxiously open a news app from Israel in order to learn which minister or coalition member has said, tweeted or done something so egregious that it triggered this summons.<br>
+All of that ends today.<br>
+From this building, I want to say something to those listening beyond its walls: The Israel you remember and love has not gone anywhere. It is here, it exists – and now, it has returned to power.<br>
+Israel lost its way for a time but it has found its way once more. I am not asking for your blind trust nor for carte blanche. I am simply asking you to observe. Judge us by what we accomplish in these first 12 months. We won’t be perfect, and not everything will change in two weeks, but we will be a normal government with a very normal prime minister, Gadi Eisenkot. He is a decent, wise and moderate man who has no desire to fight with the entire world.<br>
+Make no mistake: I have no intention of apologizing to anyone for the fact that we’ve defended ourselves. The State of Israel will defend itself and strike its enemies without hesitation. What ensures our survival is not speeches at the UN, but the strength and might of the IDF.<br>
+The Jewish people have learned, in the hardest way possible, that we must always – under all circumstances – be capable of defending ourselves, by ourselves.<br>
+On October 7th, Hamas murdered, raped and kidnapped our children – and they would do so again tomorrow given the chance. The same goes for Hezbollah. The same goes for Iran. They need to know that we will fight them without apology and without hesitation.<br>
+And yet – it is possible to fight and win without losing the world’s sympathy and support. Without losing our ability to influence both foreign governments and public opinion. We have done it before and we can do it again.<br>
+The State of Israel’s international standing is not a lost cause. Far from it. There is an attempt to argue that due to antisemitism, growing hostility from the radical left and Qatari money – our international isolation is inevitable. That it is destined only to grow.<br>
+This is nonsense. Worse yet, it is defeatist nonsense. Yes, antisemites and radicals exist. They make a lot of noise, but the overwhelming majority of Americans remain wholeheartedly committed to Israel’s security.<br>
+We have friends in Europe, in the East and in the Gulf states. With the right approach, we can return to the situation that existed just four years ago: a time when Israelis could travel anywhere in the world, say, “Hello, I’m from Israel,” and be met with,<br>
+“Welcome! We’re glad you’re here.”<br>
+We will expand the Abraham Accords to include additional countries. We will revive the “Negev Forum” with the United States, Morocco, Egypt, Bahrain, and the UAE. The Moroccan Foreign Minister reminded me yesterday that we had agreed to host the next meeting in his country and we will get started on that. We will bring back the I2U2 initiative with India, the UAE and the United States. And we will push forward, with full force, on the IMEC corridor.<br>
+Each of these initiatives – every such project – generates economic benefits, enhances our security and fosters goodwill. A country with whom others cooperate is not a pariah state. A country that is prepared to answer any question is a strong and self-confident one.<br>
+Foreign policy is security policy. Without sound relations with the world, there are no F-35 jets and no submarines from Germany. There’s no qualitative military edge for the IDF. Foreign policy is the foundation of the Israeli economy. Without sound relations with the world, there is no Israeli hi-tech sector. There are no exports. There is no technological advancement.<br>
+Israel’s very existence begins in this building. We are in the midst of the greatest diplomatic crisis in Israel’s history. In turn, the Ministry of Foreign Affairs faces its greatest challenge ever. We will rise to this challenge.<br>
+Our friends around the world have had difficult questions regarding the conduct of the outgoing government. We will not shy away from this. It is acceptable for friends to ask difficult questions – and it is incumbent upon us to provide better answers. Offering criticism is legitimate. Disagreeing is legitimate. We have a great many friends, and they have questions – so we will answer them. We are not a “Super Sparta” nor are we a “nation that shall dwell alone.”<br>
+There is also criticism from Jewish communities worldwide – and that is their right. They are our family. These communities form the bedrock of Israel’s diplomatic strength. They love Israel, pray for its well-being and have been waiting for change. That change has arrived.<br>
+From this day forward, there are three rules in this building. Rule number one: Tell the truth. The first and most important truth is that children should not have to die in the wars of adults. Not Jewish children, not Arab children. When a child dies, we grieve – openly, that very day, without waiting for authorization from Jerusalem.<br>
+Here’s your authorization. It has been given now, to all of you, in advance. This in no way diminishes the righteousness of our war. It simply means that we are decent people, guided by values, who remember that the Book of Genesis states: “In the image of God He created man.”<br>
+In this new government, if a minister says that it is permissible to starve civilians, he will be dismissed. If a minister suggests dropping an atomic bomb on Gaza, he will be dismissed. None of you will be required to defend Jewish terrorism in Judea and Samaria, nor will you have to pretend that these are merely a few “confused youths” who have fallen through the cracks of the education system.<br>
+Anyone who attacks Palestinians in Judea and Samaria, burns down homes or desecrates mosques and churches is a criminal and a terrorist and a source of shame for every one of us. We will put an end to this. On Friday, we reinstated administrative detention. Further, more stringent measures will follow.<br>
+The world needs to see- and it will see – us treating Arab society within Israel differently, too. Arab Israelis are citizens with equal rights and they deserve protection and respect. Not only due to the international implications, but also because these are our values.<br>
+I would like to remind everyone in this room: Israeli society includes not only Arab doctors and pharmacists, but also Arab ambassadors and consuls. We are proud to have them here and we are deeply appreciative of their service and commitment.<br>
+Another truth – one that many of our friends around the world may not love to hear – is that a Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7th, it also lacks majority support within Israel. Being truthful means that we will not sell the world any illusions.<br>
+On the other hand, relations with the Palestinians are not a zero-sum game. Our options are not a dangerous Palestinian terror state or nothing at all. There are many possibilities in between.<br>
+What we will offer is cautious progress, step-by-step. We will make a genuine effort to improve the situation regarding the Palestinians in Judea and Samaria and to implement President Trump’s 20-point plan for Gaza.<br>
+The fact that Hamas still retains its weapons is unfathomable. The fact that it still controls Gaza is unfathomable. We will have to address this. On the other hand, the suffering of the residents of Gaza – 1.4 million people living in tents, without electricity, heating, or sewage systems – is a human tragedy and it contributes nothing to Israel’s security. Human suffering is not a weapon. Extremists will not dictate our lives, they will not teach us how to fight our enemies, and they certainly will not determine the future of our children. Because we will not let them.<br>
+We will fight Hamas, Hezbollah, and, most certainly, Iran. Yet our goal is that a day will come when the State of Israel lives in peace with its neighbors. With Lebanon, with Syria, and with the Palestinians. As every Jew prays each morning in synagogue: “May He bring peace upon us and upon all of Israel.”<br>
+Second rule: We do not give up.<br>
+We will wage the battle for Israel’s global standing everywhere and in every arena. Today, we will inform Spain that Israel’s ambassador is returning to Madrid. Today, we will inform Ireland that we wish to reopen the Israeli embassy in Dublin.<br>
+I am aware of what those governments have said about us. Some of it is outrageous. Some of it is blatant lying. That is precisely why we are returning there. You do not boycott problems. You solve them. The entire policy of boycotts ends today. You don’t run away from a fight – you fight it.<br>
+If someone believes there is apartheid here, we must prove to them that there isn’t. If someone thinks a genocide took place in Gaza, we must explain why this is a blood libel and how Hamas uses its own children as human shields. People won’t convince themselves. If we don’t engage with them, they won’t change their minds.<br>
+There is no point in arguing with brainwashed radicals, but they are the minority. The President of France and the Prime Minister of the Netherlands are not radicals. They are friends of Israel who have disagreements with us. I believe they are wrong about many things, but if they wish to debate with us, we will debate with them. That is the job.<br>
+This is what you all know how to do. I know this ministry well – this is not my first tenure here. When you are given the space to work, you are the best in the world. So, I will let you work – and you will be the best in the world. I have tremendous confidence in you all.<br>
+Furthermore, we will no longer place our bets on a single side – not on one specific party in America nor on one particular leader in Europe. Friendship and relations with Israel are not a partisan issue in any country.<br>
+We will engage with anyone who can be influenced: left-wingers and right-wingers alike, including those who might shout at us and those who may initially be unwilling to listen. We have a correct and compelling story, and there will be times when we need to repeat it ten times, a hundred times – or, if necessary, a thousand times – until they listen. Because that is how one conducts an international campaign.<br>
+We will make a massive, coordinated effort to reach out to all Jewish communities. Reform, Conservative, and Orthodox. And we will turn a new page with all of them. This journey of repair must begin with them.<br>
+Third rule (and forgive me for stealing your line, Avigdor): Our word is our bond.<br>
+The outgoing government committed to President Trump’s 20 point plan – and then did everything in its power to torpedo it. The world took note and understood that Israel cannot be trusted. This is a crisis of credibility. A crisis that we begin to mend today.<br>
+The Ministry of Foreign Affairs will be the one that reminds everyone here at home: if Israel signs something, it must honor it. International accords must be respected. We do not lie to the media. We respect freedom of expression. Our relations with countries in the region will be based on transparency and credibility.<br>
+It is no coincidence that the Minister of Foreign Affairs is always a member of the Security Cabinet. We will not only present Israel’s position to the world. The Ministry of Foreign Affairs will also bring the world’s perspectives to every decision-making table.<br>
+The global implications of every action will be part of the decision-making process. You will assist me in this. It is part of our shared mission.<br>
+For two thousand years, the Jewish people had no foreign ministry. Jews stood in the hallway, hat in hand, waiting for someone to deign to receive them. Today, you enter through the front door with a flag, an army and a state behind you. Be proud of this and never forget it. You don’t merely explain Israel. You are Israel. In every room you enter. As of today, you have a government that will not bring shame upon you, and I expect you to be the tip of the spear of dramatic change that will unfold rapidly.<br>
+Your job is to tell the world that Israel is back. My job is to make sure that this will be true. Thank you very much.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://scottaaronson.blog/?p=10490" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  
+  <a href="06b4e4df82e26d82.html" class="prev-next">&larr; Podcast with Callum Stewart, Principal at Bullhound Capital</a>
+  
+  
+  <a href="cbbfd0650f2059f6.html" class="prev-next">AI does science. What becomes of scientists? &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-15 13:39 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
