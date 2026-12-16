@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    
+    <a href="69678d15ad99a904.html" title="Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log</h1>
+    <div class="article-meta">
+      <span class="article-source">Shtetl-Optimized</span>
+      <span>Scott</span>
+      <span>1h</span>
+      <span class="article-category">quantum</span>
+      <span>673 words</span>
+      <span>4 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log<br>
+Hopefully this time no one will scream at me for “irresponsible rumor-mongering.” While I’d already heard the news from colleagues yesterday afternoon, I waited until today, when it was already on Hacker News and other public forums, to blog about it, and I won’t say anything here that you couldn’t find elsewhere (although, given the implications, the news still seems to have gotten astonishingly little attention).<br>
+Kaiyi Zhang, a postdoc in theoretical computer science at Tsinghua University, used the new GPT 6.3 Astra to look for better classical algorithms for calculating discrete logarithms, including over elliptic curve groups such as the ones used by Bitcoin. At some point, OpenAI banned his account, in line with the apparent new policy of blocking the use of frontier AIs for cryptanalytic research. But it didn’t do so before Kaiyi/GPT apparently made some major new discoveries of cryptanalytic significance, likely comprising part (though perhaps only part) of what the frontier labs and intelligence agencies have known about but withheld from the public.<br>
+Crucially, Kaiyi then chose to make his discoveries public. See here for an essay where he sets out, with admirable clarity, exactly what he found and what he thinks it means, and see here for the most dramatic of the AI-generated research papers.<br>
+Briefly, the headline result is an algorithm for discrete log on elliptic curves over the finite field Fq, whose running time is $$ O(\exp ( (\sqrt{12}+o(1)) \sqrt{\ln q \ln \ln q} )).$$<br>
+The previous best publicly-known algorithm, Pollard’s rho, took ~√q time. This makes the complexity of elliptic curve discrete log look, at least asymptotically, a lot more similar to the complexities of factoring and “ordinary” discrete log. In the past, a central selling point for elliptic curve cryptography had been that, because Pollard’s rho was the best known attack, one could get away with much smaller key sizes.<br>
+As a crucial caveat, Kaiyi says that the constant factors make the new algorithm currently uncompetitive for solving 256-bit elliptic curve discrete log, as used for example in Bitcoin’s signature scheme. There, he loosely estimates ~2151 operations for the new algorithm, compared to ~2128 for Pollard’s rho. This means that Bitcoin isn’t in danger right this second.<br>
+On the other hand … dude. Do you have any idea how little would need to improve at this point, for Bitcoin to be in danger?<br>
+Note that Kaiyi’s reported complexity is asymptotically lower and even more dramatic than ~q1/3, which widespread speculation over the past couple weeks held was what OpenAI and Anthropic may have known internally. On the other hand, the possibility remains that the labs and/or intelligence agencies might also have (say) a ~q1/3 algorithm with better constants, which could then have more immediate implications for Bitcoin.<br>
+I just checked, and the price of Bitcoin is down 3.5% today. While no one has ever mistaken me for a finance guru, I confess to being confused as to why it isn’t down more—or, at the least, why the Bitcoin community isn’t right now treating the problem of migrating to a more secure signature scheme (like one based on lattice problems, or at the very least 384-bit elliptic curves) with vastly greater seriousness and urgency.<br>
+Anyway, I’ll let Kaiyi have the last word:<br>
+I’m particularly fond of these results. If you’d like to judge their correctness and significance for yourself, you can check the Lean proofs and ask AI for its take.<br>
+These results also give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today. I suspect they simply haven’t published them.<br>
+My personal recommendation is to start moving to new cryptographic algorithms as soon as possible. In the short term, one option is to use longer keys with conventional schemes, for instance RSA-3072 or ECC with the P-384 curve. In the longer term, consider migrating to post-quantum cryptographic algorithms based on entirely different hardness assumptions.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://scottaaronson.blog/?p=10496" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  <span></span>
+  
+  <a href="69678d15ad99a904.html" class="prev-next">Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-16 20:43 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
