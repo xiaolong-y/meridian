@@ -126,7 +126,7 @@
 <nav>
   <a href="reader.html">&larr; Reader</a>
   <div class="nav-arrows">
-    
+    <a href="3eb7e542b33f9bc8.html" title="QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer">&larr; prev</a>
     <a href="69678d15ad99a904.html" title="Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing">next &rarr;</a>
   </div>
 </nav>
@@ -137,9 +137,9 @@
     <div class="article-meta">
       <span class="article-source">Shtetl-Optimized</span>
       <span>Scott</span>
-      <span>1h</span>
+      <span>9h</span>
       <span class="article-category">quantum</span>
-      <span>673 words</span>
+      <span>783 words</span>
       <span>4 min read</span>
     </div>
   </div>
@@ -147,15 +147,17 @@
   
   <div class="article-content" id="article-body">
     <p>Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log<br>
+[Announcement before the main post: Are you, like many who have emailed me, terrified by all these bombshells, and motivated by them to get involved in AI safety research? If so, you might want to attend a Berkeley Simons Laufer Winter School on Mechanistic Interpretation in Neural Nets, February 16-19. Or you might want to read How Scientists Can Work on AI Safety. Thanks to my friend Mike Winer for the heads-ups.]<br>
 Hopefully this time no one will scream at me for “irresponsible rumor-mongering.” While I’d already heard the news from colleagues yesterday afternoon, I waited until today, when it was already on Hacker News and other public forums, to blog about it, and I won’t say anything here that you couldn’t find elsewhere (although, given the implications, the news still seems to have gotten astonishingly little attention).<br>
 Kaiyi Zhang, a postdoc in theoretical computer science at Tsinghua University, used the new GPT 6.3 Astra to look for better classical algorithms for calculating discrete logarithms, including over elliptic curve groups such as the ones used by Bitcoin. At some point, OpenAI banned his account, in line with the apparent new policy of blocking the use of frontier AIs for cryptanalytic research. But it didn’t do so before Kaiyi/GPT apparently made some major new discoveries of cryptanalytic significance, likely comprising part (though perhaps only part) of what the frontier labs and intelligence agencies have known about but withheld from the public.<br>
 Crucially, Kaiyi then chose to make his discoveries public. See here for an essay where he sets out, with admirable clarity, exactly what he found and what he thinks it means, and see here for the most dramatic of the AI-generated research papers.<br>
 Briefly, the headline result is an algorithm for discrete log on elliptic curves over the finite field Fq, whose running time is $$ O(\exp ( (\sqrt{12}+o(1)) \sqrt{\ln q \ln \ln q} )).$$<br>
-The previous best publicly-known algorithm, Pollard’s rho, took ~√q time. This makes the complexity of elliptic curve discrete log look, at least asymptotically, a lot more similar to the complexities of factoring and “ordinary” discrete log. In the past, a central selling point for elliptic curve cryptography had been that, because Pollard’s rho was the best known attack, one could get away with much smaller key sizes.<br>
+The previous best publicly-known algorithm until very recently, Pollard’s rho, took ~√q time. This made the complexity of elliptic curve discrete log look, at least asymptotically, a lot more similar to the complexities of factoring and “ordinary” discrete log. In the past, a central selling point for elliptic curve cryptography had been that, because Pollard’s rho was the best known attack, one could get away with much smaller key sizes.<br>
 As a crucial caveat, Kaiyi says that the constant factors make the new algorithm currently uncompetitive for solving 256-bit elliptic curve discrete log, as used for example in Bitcoin’s signature scheme. There, he loosely estimates ~2151 operations for the new algorithm, compared to ~2128 for Pollard’s rho. This means that Bitcoin isn’t in danger right this second.<br>
 On the other hand … dude. Do you have any idea how little would need to improve at this point, for Bitcoin to be in danger?<br>
 Note that Kaiyi’s reported complexity is asymptotically lower and even more dramatic than ~q1/3, which widespread speculation over the past couple weeks held was what OpenAI and Anthropic may have known internally. On the other hand, the possibility remains that the labs and/or intelligence agencies might also have (say) a ~q1/3 algorithm with better constants, which could then have more immediate implications for Bitcoin.<br>
 I just checked, and the price of Bitcoin is down 3.5% today. While no one has ever mistaken me for a finance guru, I confess to being confused as to why it isn’t down more—or, at the least, why the Bitcoin community isn’t right now treating the problem of migrating to a more secure signature scheme (like one based on lattice problems, or at the very least 384-bit elliptic curves) with vastly greater seriousness and urgency.<br>
+(Update: I’m told by others that my information is outdated, and the Bitcoin community has started to take the issue much more seriously within the last month. I hope for their sakes that that’s true!)<br>
 Anyway, I’ll let Kaiyi have the last word:<br>
 I’m particularly fond of these results. If you’d like to judge their correctness and significance for yourself, you can check the Lean proofs and ask AI for its take.<br>
 These results also give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today. I suspect they simply haven’t published them.<br>
@@ -171,7 +173,9 @@ My personal recommendation is to start moving to new cryptographic algorithms as
 
 
 <div class="bottom-nav">
-  <span></span>
+  
+  <a href="3eb7e542b33f9bc8.html" class="prev-next">&larr; QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer</a>
+  
   
   <a href="69678d15ad99a904.html" class="prev-next">Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing &rarr;</a>
   
@@ -180,7 +184,7 @@ My personal recommendation is to start moving to new cryptographic algorithms as
 <div class="article-footer">
   <a href="reader.html">Reader</a> |
   <a href="../index.html">Dashboard</a> |
-  Generated 2026-12-16 20:43 UTC
+  Generated 2026-12-17 04:26 UTC
 </div>
 
 <script type="module">
