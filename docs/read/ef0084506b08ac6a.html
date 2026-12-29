@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podcast with Sanket Deshpande &amp; Aishwarya Das, Cofounders of Dirac Labs — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    <a href="8402fe88a5a57180.html" title="Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem">&larr; prev</a>
+    <a href="39ded26f0622b0d4.html" title="Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">Podcast with Sanket Deshpande &amp; Aishwarya Das, Cofounders of Dirac Labs</h1>
+    <div class="article-meta">
+      <span class="article-source">Quantum Computing Report</span>
+      <span>Doug Finke</span>
+      <span>6h</span>
+      <span class="article-category">quantum</span>
+      <span>3372 words</span>
+      <span>17 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>Underwater there is no GPS. On their longest missions, even nuclear submarines have to surface, float a buoy or rely on aircraft to get a position fix. Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth’s magnetic field can correct the drift of inertial sensors, and why they chose nitrogen-vacancy diamond sensors, which are less sensitive today, because a commercial foundry can make them. They also cover their golf-ball-sized sensor’s flight on a Cessna, with navigation done in post-processing, their in-house AI denoising, and their plan to start with defense and then move to civilian AUVs.<br>
+Key takeaways<br>
+- Magnetic navigation keeps the usual accelerometers and gyroscopes for fast updates. It swaps GPS for magnetic position fixes that correct drift, but it still needs a known starting point.<br>
+- Underwater positioning has no general solution. On long missions submarines surface or rely on aircraft, and acoustic seabed tracking only works within about ten meters of the bottom.<br>
+- Dirac Labs chose NV diamond sensors over optically pumped magnetometers. It accepts lower sensitivity and maturity today because NV sensors can be made in a commercial foundry.<br>
+- The golf-ball-sized sensor has flown on a Cessna, with navigation done in post-processing. Underwater AUV tests and demos with defense primes come next.<br>
+Transcript<br>
+Yuval Boger: Hello, Sanket. Hello, Aishwarya. Thank you very much for joining me today.<br>
+Aishwarya Das: Thank you, Yuval. It’s our pleasure to be here.<br>
+Sanket Deshpande: Yeah, happy to be here.<br>
+Yuval: So who are you, and what do you do?<br>
+Sanket: We are the co-founders of Dirac Labs. At Dirac Labs, we are building the GPS for underwater using quantum sensing.<br>
+Yuval: How does that work?<br>
+Sanket: Yeah, I thought you would never ask. We use tiny variations in magnetic fields for navigation, so imagine this to be a very advanced compass of sorts. But to explain in more detail, Earth’s magnetic field varies a little bit based on geological structures: different minerals, underground materials, and whatnot.<br>
+It causes small variations over the surface of the Earth. We use quantum sensors to measure those tiny variations and use that to guide our navigation systems, so that you’re able to position yourself in real time on the Earth’s surface without relying on any kind of artificial signals such as GPS or beacons.<br>
+Yuval: So if I’m driving in an area without GPS and I have an accelerometer, over time that will accumulate drift, right?<br>
+The acceleration only gives me… I mean, I can integrate that into velocity and then integrate it into position, but that doesn’t sound like what you’re doing. So how is that different?<br>
+Sanket: Yeah. Any navigation system works by having a fast update from the accelerometers, gyroscopes, and whatnot that are on your device.<br>
+But because it has drift that accumulates over time, you need some form of aiding to correct that drift. In most cases, that’s GPS, right? GPS is the slow update that helps you correct that drift over, say, one-hertz timescales. What we are doing is using the same accelerometers and the same gyroscopes to get your fast update.<br>
+But instead of using GPS, we are using magnetic position updates to correct that drift. That gives you the ability to navigate without looking for a GPS signal. There are various kinds of accelerometers and gyroscopes you can get, right? But the goal here is to not have to use high-end, super expensive accelerometers and gyroscopes, which you could use, and which have less and less drift.<br>
+Usually the drift is inversely proportional to the cost. So the goal is to keep the overall cost of the system as low as your commercial GPS devices. But instead of relying on GPS-like signals, they rely on Earth’s magnetic field for positioning.<br>
+Yuval: But help me understand the starting point. Let’s assume I’m completely stationary, I’m out in the field, and I do have a GPS signal.<br>
+The GPS signal can give me an indication of where I am in the world, right? Because maybe I see more than one satellite and so on. But how does that work with a single sensor underwater? How do you get the initial position?<br>
+Sanket: Yeah. In a lot of these settings, you usually know your initial position, your starting point, right?<br>
+And then based on that, you can keep correcting your position. It’s something called dead reckoning, right? Technically, if you know your acceleration and you know your heading, you should always be able to determine your position. The only reason you can’t is because of drift.<br>
+So if you can aid your inertial systems, you have an advanced form of dead reckoning that lets you position without relying on GPS. But you do need to know your starting point to then know your position with respect to that starting point.<br>
+Yuval: So if I know my initial position underwater, then the sensor, I think it’s an NV sensor, can help me do the dead reckoning, right?<br>
+Now, we’ve seen other sensors used in GPS-free navigation: neutral atom sensors, maybe others. What are the advantages of using your type of sensor?<br>
+Sanket: Yeah. In the realm of quantum technologies for positioning, especially with magnetic fields, optically pumped magnetometers are the highest-TRL commercially available sensors today, right?<br>
+But they do face certain bottlenecks around how fragile and how expensive they are today. We decided to bet on nitrogen-vacancy centers, which are solid-state defects in a diamond crystal, to measure magnetic fields. The specific reason is that, yes, today they have less sensitivity and they are lower TRL compared to OPMs, but it is possible to make these sensors foundry-compatible, which means that at scale, we can make them in a commercial foundry.<br>
+That’s how, just like GPS, which was initially deployed on defense platforms, we could first deploy on defense but then eventually transition to civilian use cases as well. So that’s why we decided to go with nitrogen-vacancy centers as a sensing platform.<br>
+Yuval: In your introduction, you mentioned that the goal is to enable GPS-free navigation underwater.<br>
+Why just underwater? There are other instances where GPS is not available.<br>
+Sanket: Yeah. I think there are a lot of reasons not to rely on GPS for navigation, underwater and beyond, right? As a company, yes, there are reasons to build GPS alternatives for airborne and even ground-based systems, and we’re all for that.<br>
+But there is really no good solution for positioning underwater, right? There are various approaches. If you’re near the ocean floor, you’ll use one technology. In some scenarios, you’ll dive for 10 minutes, have to surface to get your GPS fix, and then dive again. So every use case has evolved its own creative solution in the underwater domain.<br>
+We just find it really exciting as an opportunity that today, all the advances in quantum technologies and all the advances in AI give us the potential to literally build a GPS-like solution in the underwater domain. In the airborne domain, yes, there are scenarios where you don’t have access to GPS because an adversary is blocking it, or you’re in a tunnel, and whatnot, right?<br>
+But those are limited scenarios. As an opportunity to deploy quantum technologies, underwater seems like a way, way more interesting space to be in.<br>
+Yuval: Where is the innovation? As I see it, the innovation could be in the sensor itself, or it could be more in the signal processing and the dead reckoning side. Or maybe it’s in both, or in other areas. So where is the innovation?<br>
+Sanket: Yeah. There are three parts you need to get right to position yourself with this magnetic navigation architecture, right?<br>
+One is the sensor hardware. You need to be able to measure magnetic fields with the required accuracy and with the required form factor for mobile platforms and whatnot. Second is algorithms for magnetic denoising, right? You’ll always have magnetic noise coming from your onboard vehicle systems.<br>
+And the third is sensor fusion, right? How do you take your magnetic position updates and fuse them with your inertial sensors and other navigation modalities? All three are equally important in my opinion, and we are focusing on all three. We have a pathway and roadmap to developing compact, scalable sensors.<br>
+At the same time, we developed an in-house AI model for denoising, or canceling, magnetic noise, and we are also developing algorithms for sensor fusion.<br>
+Yuval: Aishwarya, maybe you could tell me about the genesis of the company: how you got started, where you are, how many people you have.<br>
+What is the current status of the product? What can you share?<br>
+Aishwarya: Sure. We have a very interesting backstory as to how all of this started. Sanket and I both did our undergrad in India. We met while building India’s first Hyperloop pod, which was actually a finalist in Elon Musk’s Hyperloop Pod Competition.<br>
+Way back in 2017, he had this worldwide student competition where he wanted universities to build their own Hyperloop pods, and that’s how I met Sanket. He was a senior in my college. Soon after the competition, we realized that we had a lot of similar interests in building technology, and that’s how we came together.<br>
+At the time, Sanket was building India’s first student-led microsatellite, and I helped him raise some money. This was in my third year of engineering. That ended up being a very successful launch. Soon after that, we had a conversation about doing something in the field of quantum technologies, but we were really not sure. We were about to get some funding, but that didn’t end up happening.<br>
+It was in that period that we got the domain name diraclabs.com. So we’ve had this domain name since 2018. Unfortunately, we couldn’t raise money back then, and the company just didn’t start. We had no clear idea. I ended up dropping out of engineering. Sanket went on to start another company called Pixxel, which is India’s largest satellite manufacturing company.<br>
+They do hyperspectral imagery. He left that soon after, and Sanket spent some time doing quantum sensing at a startup, Atomionics, and then started his PhD in the field at the University of Wisconsin–Madison. I had spent some time working with startups and doing machine learning at the MIT Media Lab.<br>
+So I had some idea of how the startup world worked. It was in 2022 that we got together again. This was during his PhD, when we were at a point where we could take some of the research he had done and start a company. So we started this in 2023 with a very different idea, but in the field of quantum sensors and quantum technology.<br>
+We ended up getting a grant from NASA, and that’s how we started our journey in 2023. As of today, we are around five or six people in the company. We have our own working quantum sensor in our lab right now. We have a lot of deployments lined up with American defense primes, where we are going to demonstrate on their platforms in the coming months.<br>
+Apart from that, we have a lot of commercial traction, where we are going to deploy our sensors on certain AUVs and test the sensor in an underwater setting. So far, we have put it on a Cessna and shown that the sensor is able to take magnetic field measurements, and we can do magnetic navigation in post-processing.<br>
+The next steps for us are to put this sensor in an AUV, do underwater tests, and then further refine the sensor to the standard where an underwater robot can use it independently to navigate autonomously.<br>
+Yuval: There have been some impressive demos of GPS-free navigation with one of the large defense contractors and, I think, Q-CTRL. How would you compare your technology to theirs?<br>
+Sanket: Yeah. Q-CTRL has been doing some fantastic, impressive demonstrations of this concept, and I think we see it as an overall benefit for the industry, right?<br>
+It showcases more and more capabilities of quantum platforms creating impact in the real world, right? We are a much, much newer company compared to some of these other folks. And I think we have a unique approach toward building the sensor stack and integrating our algorithms within the sensor stack itself.<br>
+So I think it’ll be an interesting future ahead, with several companies coming together to build out and demonstrate what’s possible with quantum technologies today, right? It’s a very exciting time period that we are living in, right? The things that are enabled by quantum and AI combined are just super exciting.<br>
+Yuval: How large is the system, and what do you expect it to cost?<br>
+Sanket: Yeah, today our system is about the size of a golf ball. Over the next couple of years, we expect it to really be a chip-scale sensor. In terms of cost, I don’t have a very direct number because we are still super early in the process of demonstrations and deployment. But I do expect it to be not a bespoke, novel sensor or system, but more of a commercially deployable price point over the next few years.<br>
+Yuval: That’s an excellent non-answer answer. Can you be a little more specific? Is it $1? Is it $1,000? Is it a million? Anywhere.<br>
+Sanket: Definitely not a million, and definitely not a dollar. So somewhere in that range. But really, I just think we are early enough in the technical development pathway. We do intend the cost to be something in the range of what it costs today for underwater demonstrations, right?<br>
+And to beat that by an order of magnitude or so. But we also don’t want it to cost a defense-contractor price point, right? Because then, at least for us as founders, it doesn’t meet the vision of what we set out to do, which is to build a truly GPS-like system, right?<br>
+GPS is accessible to all of us, not just defense companies. So that’s the goal, and we’ll strive to bring down the cost of the hardware and make access to this technology more widespread in civilian systems.<br>
+Yuval: Out of curiosity, submarines can be underwater for extended periods of time. How does a submarine navigate today?<br>
+Sanket: Yeah. Submarines have some of the most advanced navigation systems, right? That’s mainly very high-quality inertial systems: fiber-optic gyros, accelerometers, and whatnot.<br>
+But even then, on the longest mission durations, submarines need to either surface or come close to the surface and send up a buoy that can receive GPS signals. Or a lot of times, you actually have aircraft flying above oceans and seas with a really long antenna that transmits long-wavelength signals that can penetrate the water to reach the submarines, right?<br>
+None of these approaches are accessible to broader civilian use cases. The point is that even if you have an advanced nuclear-powered submarine, positioning and navigation are still a bottleneck that forces it to either surface or use aircraft-based positioning aids.<br>
+That again adds to the point that in the underwater realm, there are always these creative solutions that people have found, right? For example, oil and gas companies doing any kind of underwater survey use acoustic waves to track the seabed, right?<br>
+And they navigate with that. So you’re aiding your navigation system, but you have to be very close to the seabed. If you go above ten meters or so, you lose track of the seabed and you won’t be able to position yourself. So these are the challenges, right?<br>
+Various industries have come up with their own ways that work for them, but it’s not a GPS-like solution.<br>
+Yuval: Given that submarines couldn’t be a very, very large market, what is the primary vehicle where you expect this sensor to be used underwater?<br>
+Aishwarya: We’ll do our own fleet services, but essentially we’ll put our sensor with companies that have their own AUVs, and then help them collect different kinds of data and keep their assets underwater for long periods of time.<br>
+To think about it a little more clearly: the reason we haven’t had a thriving underwater economy, the reason we are not able to service our pipelines, and the reason that whenever there’s an explosion we don’t really know what is happening over there, is that we do not have the ability to stay underwater for long periods of time and to navigate and observe.<br>
+Our system is essentially the first step that enables this universally. It enables positioning underwater everywhere. The same way drones let you move something from point A to point B through the atmosphere, we want to enable the same thing underwater. But the first step is to build a navigation system that we can rely on.<br>
+As we start our trials, our focus is on demonstrating our quantum positioning system on small AUVs, so that these AUVs can stay underwater for long periods of time and do the job they have to do. Whether that’s bathymetry, looking at shipwrecks, servicing underwater pipelines, or inspecting oil and gas assets, all of these things are enabled by the technology we are building.<br>
+That’s the vision we see: because of the advancements in quantum sensing and AI, it is now possible to build your own sensor, your own algorithms, and the maps required for it. This wasn’t possible before. You would have companies that only worked on the hardware aspect.<br>
+You’d have companies that only worked on the software aspect, and other companies that came in to do the denoising and so on. Now, with the advancements in AI, we can use all of that to build a full-stack system that sits on an AUV and allows it to stay underwater for long periods of time.<br>
+And whatever it is that our customer wants to do, we enable that. We obviously want to start with defense because the price point will be higher, since we haven’t reached scale. But unlike Q-CTRL and some other companies that have taken a different architecture for their quantum sensors, our architecture allows us to manufacture at a very large scale.<br>
+Once we start doing that, the price point comes down. So this is how we see the next few years for us at Dirac Labs. We’re going to start with these small deployments and see how they go. Then, after those deployments, we’ll see whether we can navigate from point A to point B underwater continuously without resurfacing.<br>
+Once that happens, we’ll start doing our own fleet services and providing other kinds of services. All of that is enabled by this technology, which just wasn’t available before.<br>
+Yuval: Understood. As we come to the end of our conversation today, I wanted to ask you a hypothetical. If you could have dinner with one of the quantum greats, or in your case, the sensing greats, dead or alive, who would it be?<br>
+Sanket: I personally am very impressed with what the team at Vector Atomic has been able to achieve, so I would love to have dinner with Jamil, the CEO of Vector Atomic.<br>
+Aishwarya: Yeah. I would go a little historic and, as the name suggests, talk to Paul Dirac and have a conversation with him about his thesis in 1920. Would he ever have thought of it enabling navigation, of it enabling the entire electronic revolution?<br>
+I think it would be a very, very interesting conversation, to see how his thesis from 1920, which was just about quantum mechanics… From what we have read in his biographies, he was very quiet, but he would give very nice, long lectures on quantum mechanics and what its uses could be.<br>
+There are some videos on YouTube from his last few years, at the University of Miami. So yes, I would love to talk to him, tell him what we are building, and see if it excites him.<br>
+Yuval: Sanket, Aishwarya, thank you so much for spending some time with me.<br>
+Aishwarya: Thank you, Yuval.<br>
+Sanket: This was great. Thanks to you, Yuval. Great chatting with you.<br>
+Yuval Boger is the Chief Marketing Officer of QuEra Computing.</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs/" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  
+  <a href="8402fe88a5a57180.html" class="prev-next">&larr; Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem</a>
+  
+  
+  <a href="39ded26f0622b0d4.html" class="prev-next">Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-29 01:27 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
