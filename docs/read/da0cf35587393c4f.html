@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Does It Take to Get a Quantum Application into Commercial Production? — Meridian Reader</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&family=IBM+Plex+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FFFCF0; --card: #F2F0E5; --text: #2D2B28;
+      --dim: #6F6E69; --muted: #DAD8CE;
+      --accent: #205EA6; --link: #24837B; --purple: #5E409D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #100F0F; --card: #1C1B1A; --text: #CECDC3;
+        --dim: #878580; --muted: #403E3C;
+        --accent: #4385BE; --link: #3AA99F; --purple: #8B7EC8;
+      }
+    }
+
+    body {
+      background: var(--bg); color: var(--text);
+      max-width: 680px; margin: 0 auto; padding: 12px 16px;
+      line-height: 1.6;
+    }
+
+    /* Navigation bar */
+    nav {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 6px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--muted);
+      color: var(--dim);
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .nav-arrows { display: flex; gap: 12px; }
+    .nav-arrows a { color: var(--dim); }
+    .nav-arrows a:hover { color: var(--accent); }
+
+    /* Article header */
+    .article-header { margin-bottom: 16px; }
+    .article-title {
+      font: 500 16px/1.3 'IBM Plex Mono', monospace;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .article-meta {
+      font: 400 9px 'IBM Plex Mono', monospace;
+      color: var(--dim); display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .article-source { color: var(--link); font-weight: 500; }
+    .article-category {
+      color: var(--purple); text-transform: uppercase;
+      letter-spacing: 0.5px; font-size: 8px;
+    }
+
+    /* Article content */
+    .article-content {
+      font: 300 14px/1.7 'IBM Plex Serif', Georgia, serif;
+      color: var(--text);
+    }
+    .article-content p { margin-bottom: 12px; }
+    .article-content h1, .article-content h2, .article-content h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500; margin: 20px 0 8px;
+    }
+    .article-content h1 { font-size: 15px; }
+    .article-content h2 { font-size: 13px; }
+    .article-content h3 { font-size: 12px; color: var(--dim); }
+    .article-content a { color: var(--link); }
+    .article-content img {
+      max-width: 100%; height: auto;
+      border: 1px solid var(--muted); border-radius: 2px;
+      margin: 8px 0;
+    }
+    .article-content blockquote {
+      border-left: 2px solid var(--accent); padding-left: 12px;
+      margin: 12px 0; color: var(--dim); font-style: italic;
+    }
+    .article-content pre, .article-content code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; background: var(--card);
+      border: 1px solid var(--muted); border-radius: 2px;
+    }
+    .article-content pre { padding: 8px; margin: 8px 0; overflow-x: auto; white-space: pre-wrap; }
+    .article-content code { padding: 1px 3px; }
+    .article-content pre code { background: none; border: none; padding: 0; }
+    .article-content ul, .article-content ol { margin: 8px 0 8px 20px; }
+    .article-content li { margin: 4px 0; }
+
+    /* Fallback message */
+    .fallback {
+      font: 400 10px 'IBM Plex Mono', monospace;
+      background: var(--card); border: 1px solid var(--muted);
+      border-radius: 2px; padding: 12px; margin: 8px 0;
+      color: var(--dim);
+    }
+    .fallback a { color: var(--link); }
+
+    /* Footer */
+    .article-footer {
+      margin-top: 24px; padding-top: 8px;
+      border-top: 1px solid var(--muted);
+      font: 400 8px 'IBM Plex Mono', monospace;
+      color: var(--dim); text-align: center;
+    }
+    .article-footer a { color: var(--link); text-decoration: none; }
+
+    /* Bottom nav */
+    .bottom-nav {
+      display: flex; justify-content: space-between;
+      margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;
+    }
+    .bottom-nav a { color: var(--link); text-decoration: none; }
+    .bottom-nav a:hover { text-decoration: underline; }
+    .bottom-nav .prev-next { max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="reader.html">&larr; Reader</a>
+  <div class="nav-arrows">
+    <a href="a69501624f1cfb03.html" title="U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures">&larr; prev</a>
+    <a href="8cd148ad62a17291.html" title="Rigetti 108-Qubit Cepheus-Class System Passes Customer Acceptance at India’s C-DAC">next &rarr;</a>
+  </div>
+</nav>
+
+<article>
+  <div class="article-header">
+    <h1 class="article-title">What Does It Take to Get a Quantum Application into Commercial Production?</h1>
+    <div class="article-meta">
+      <span class="article-source">Quantum Computing Report</span>
+      <span>Doug Finke</span>
+      <span>5h</span>
+      <span class="article-category">quantum</span>
+      <span>627 words</span>
+      <span>4 min read</span>
+    </div>
+  </div>
+
+  
+  <div class="article-content" id="article-body">
+    <p>We hear a lot of terms related to a similar concept: Quantum Supremacy, Quantum Utility, Quantum Advantage, Beyond Classical, and so on. All of these refer to an application that runs better on a quantum computer than on a classical one. “Better” can be defined in several ways; the application might run faster, produce more accurate results, cost less, solve a problem that is classically intractable, or simply be easier to use.<br>
+Whatever label you prefer, most examples we hear about today are demonstrations, proofs of concept, or crafted problems with little real-world utility. While these are interesting, what the industry truly wants to see are production applications in regular commercial use; integrated into an organization’s IT and operational workflows that run routinely. After all, investors and governments are pouring billions into quantum computing, and they want to see a return on those investments.<br>
+Until recently, we had only heard of a few industrial applications running on D-Wave’s quantum annealing machines, and none on gate-based systems. The prevailing assumption has been that early fault-tolerant machines would be required before any gate-based quantum application could reach production.<br>
+A First in Gate-Based Production<br>
+Recently, the United States Air Force 448th Supply Chain Management Wing at Tinker Air Force Base announced that it is using a quantum computing solution called “Q-AIM” to improve inventory part allocations and guide buy/repair decisions.<br>
+The Q-AIM quantum software program takes inputs such as lead time, repair turnaround time, and many other supply chain and sourcing factors, and outputs critical recommendations on:<br>
+- How many parts are needed<br>
+- Whether they should be sourced new or repaired<br>
+- When they are needed, down to the day<br>
+- Where the parts should be stocked<br>
+To our knowledge, this is the first production quantum application running on a gate-based machine.<br>
+The Five-Year Journey to Production<br>
+To find out what it takes to move a quantum application from an initial concept to regular production, we spoke with Ethan Krimins, CEO of Quantum Research Sciences.<br>
+The program began in 2021 with a U.S. government Small Business Technology Transfer (STTR) grant. It progressed through three phases over five years before reaching production:<br>
+- Phase 1 (12 months): Defining what the program needed to accomplish.<br>
+- Phase 2 (18 months): Programming a prototype solution.<br>
+- Phase 3 (24 months): Testing and operationalizing the code. Developing a cybersecure process took nearly a year. Phase 3 included roughly six full-scale test runs before the system was cleared for production.<br>
+The Air Force began using Q-AIM in 2025 to guide procurement decisions covering millions of dollars in inventory, delivering spare-parts forecasts that are significantly more accurate than the previous classical solution.<br>
+Looking Ahead<br>
+The application currently runs on either IBM’s Heron or Nighthawk processors, though the code itself can be compiled to run on any gate-based quantum system. A patent application has been filed for the underlying algorithm; until it is approved, the technical details of the exact algorithm remain confidential.<br>
+As with many software programs, putting an initial version into production has sparked new ideas for enhancements and additional features, keeping Quantum Research Sciences busy. Furthermore, because the application was developed under a dual-use STTR grant, Quantum Research Sciences can also offer Q-AIM to public commercial customers as well as the U.S. Federal Government.<br>
+To summarize the effort, Ethan Krimins shared:<br>
+“Building breakthrough quantum technology takes serious vision and persistence; it’s taken us five years of dedicated focus to get here. The good news for forward-thinking companies is that you don’t have to start from scratch. For those who face similar inventory logistics type problems, leveraging Q-AIM can allow you to bypass years of heavy investment and complex development, tapping directly into a proven foundation to start realizing the benefits of quantum today.”</p>
+  </div>
+  
+</article>
+
+
+<div style="margin-top: 12px; font: 400 9px 'IBM Plex Mono', monospace;">
+  <a href="https://quantumcomputingreport.com/what-does-it-take-to-get-a-quantum-application-into-commercial-production/" target="_blank" rel="noopener" style="color: var(--link);">Open original &rarr;</a>
+</div>
+
+
+<div class="bottom-nav">
+  
+  <a href="a69501624f1cfb03.html" class="prev-next">&larr; U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures</a>
+  
+  
+  <a href="8cd148ad62a17291.html" class="prev-next">Rigetti 108-Qubit Cepheus-Class System Passes Customer Acceptance at India’s C-DAC &rarr;</a>
+  
+</div>
+
+<div class="article-footer">
+  <a href="reader.html">Reader</a> |
+  <a href="../index.html">Dashboard</a> |
+  Generated 2026-12-31 04:49 UTC
+</div>
+
+<script type="module">
+  // Pretext integration for article body text layout
+  var _pretext = null;
+  try {
+    var mod = await import('https://cdn.jsdelivr.net/npm/@chenglou/pretext@0.0.3/dist/layout.js');
+    _pretext = { prepare: mod.prepare, layout: mod.layout };
+  } catch (e) {
+    // CDN unreachable — plain rendering is fine
+  }
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Escape' || e.key === 'q') {
+      window.location.href = 'reader.html';
+    }
+  });
+</script>
+
+</body>
+</html>
